@@ -16,7 +16,7 @@ import { AuthContext } from "../../contexts/AuthContext";
 const { Title, Text } = Typography;
 const { useBreakpoint } = Grid;
 
-export default function TabelaJogos({ jogos }) {
+export default function TabelaJogos({ jogos, esconderRanking }) {
   const { user, toggleFavorito, checkIsFavorito } = useContext(AuthContext);
   const navigate = useNavigate();
 
@@ -100,7 +100,10 @@ export default function TabelaJogos({ jogos }) {
                       overflow: "hidden",
                     }}
                   >
-                    <Link to={`/jogo/${jogo.id}`} aria-label={`Ver detalhes do jogo ${jogo.titulo}`}>
+                    <Link
+                      to={`/jogo/${jogo.id}`}
+                      aria-label={`Ver detalhes do jogo ${jogo.titulo}`}
+                    >
                       <img
                         src={jogo.capa}
                         alt={`Capa de ${jogo.titulo}`}
@@ -112,31 +115,45 @@ export default function TabelaJogos({ jogos }) {
                         }}
                       />
                     </Link>
-                    <div
-                      aria-label={`Ranking de busca: número ${index + 1}`}
-                      style={{
-                        position: "absolute",
-                        top: 0,
-                        left: 0,
-                        background: "#0060f0",
-                        color: "#fff",
-                        padding: "2px 10px",
-                        fontWeight: "bold",
-                        fontSize: "14px",
-                        borderBottomRightRadius: "4px",
-                        pointerEvents: "none",
-                      }}
-                    >
-                      #{index + 1}
-                    </div>
+                    {!esconderRanking && (
+                      <div
+                        aria-label={`Ranking de busca: número ${index + 1}`}
+                        style={{
+                          position: "absolute",
+                          top: 0,
+                          left: 0,
+                          background: "#0060f0",
+                          color: "#fff",
+                          padding: "2px 10px",
+                          fontWeight: "bold",
+                          fontSize: "14px",
+                          borderBottomRightRadius: "4px",
+                          pointerEvents: "none",
+                        }}
+                      >
+                        #{index + 1}
+                      </div>
+                    )}
                   </div>
                 </Col>
 
-                <Col xs={24} sm={12} md={13} style={{ textAlign: isMobile ? "center" : "left" }}>
-                  <Space direction="vertical" size={6} style={{ width: "100%" }}>
+                <Col
+                  xs={24}
+                  sm={12}
+                  md={13}
+                  style={{ textAlign: isMobile ? "center" : "left" }}
+                >
+                  <Space
+                    direction="vertical"
+                    size={6}
+                    style={{ width: "100%" }}
+                  >
                     <Link
                       to={`/jogo/${jogo.id}`}
-                      style={{ display: "inline-block", textDecoration: "none" }}
+                      style={{
+                        display: "inline-block",
+                        textDecoration: "none",
+                      }}
                     >
                       <Title
                         level={3}
@@ -156,7 +173,7 @@ export default function TabelaJogos({ jogos }) {
                       style={{
                         alignItems: "center",
                         justifyContent: isMobile ? "center" : "flex-start",
-                        width: "100%"
+                        width: "100%",
                       }}
                     >
                       <Text style={{ color: "#8f98a0", fontSize: "15px" }}>
@@ -175,8 +192,17 @@ export default function TabelaJogos({ jogos }) {
                   </Space>
                 </Col>
 
-                <Col xs={24} sm={6} md={6} style={{ textAlign: isMobile ? "center" : "right" }}>
-                  <Row justify={isMobile ? "center" : "end"} align="middle" gutter={[24, 12]}>
+                <Col
+                  xs={24}
+                  sm={6}
+                  md={6}
+                  style={{ textAlign: isMobile ? "center" : "right" }}
+                >
+                  <Row
+                    justify={isMobile ? "center" : "end"}
+                    align="middle"
+                    gutter={[24, 12]}
+                  >
                     <Col style={{ textAlign: "center", minWidth: "60px" }}>
                       <div
                         style={{
@@ -186,8 +212,15 @@ export default function TabelaJogos({ jogos }) {
                           gap: "6px",
                         }}
                       >
-                        <StarFilled aria-hidden="true" style={{ color: "#f5c518", fontSize: "18px" }} />
-                        <Text strong aria-label={`Nota média: ${jogo.notaMedia.toFixed(1)}`} style={{ color: "#fff", fontSize: "18px" }}>
+                        <StarFilled
+                          aria-hidden="true"
+                          style={{ color: "#f5c518", fontSize: "18px" }}
+                        />
+                        <Text
+                          strong
+                          aria-label={`Nota média: ${jogo.notaMedia.toFixed(1)}`}
+                          style={{ color: "#fff", fontSize: "18px" }}
+                        >
                           {jogo.notaMedia.toFixed(1)}
                         </Text>
                       </div>
@@ -197,17 +230,32 @@ export default function TabelaJogos({ jogos }) {
                       <div
                         style={{
                           display: "flex",
-                          flexDirection: "row", 
+                          flexDirection: "row",
                           alignItems: "center",
-                          gap: "16px", 
-                          justifyContent: isMobile ? "center" : "flex-end"
+                          gap: "16px",
+                          justifyContent: isMobile ? "center" : "flex-end",
                         }}
                       >
-
                         <Button
                           type="text"
-                          aria-label={isFav ? "Remover dos favoritos" : "Adicionar aos favoritos"}
-                          icon={isFav ? <HeartFilled aria-hidden="true" style={{ color: "#ff4d4f" }} /> : <HeartOutlined aria-hidden="true" style={{ color: "#66c0f4" }} />}
+                          aria-label={
+                            isFav
+                              ? "Remover dos favoritos"
+                              : "Adicionar aos favoritos"
+                          }
+                          icon={
+                            isFav ? (
+                              <HeartFilled
+                                aria-hidden="true"
+                                style={{ color: "#ff4d4f" }}
+                              />
+                            ) : (
+                              <HeartOutlined
+                                aria-hidden="true"
+                                style={{ color: "#66c0f4" }}
+                              />
+                            )
+                          }
                           style={{
                             color: isFav ? "#ff4d4f" : "#66c0f4",
                             fontWeight: "600",
@@ -221,7 +269,12 @@ export default function TabelaJogos({ jogos }) {
                         <Button
                           type="text"
                           aria-label={`Avaliar o jogo ${jogo.titulo}`}
-                          icon={<StarOutlined aria-hidden="true" style={{ color: "#f5c518" }} />}
+                          icon={
+                            <StarOutlined
+                              aria-hidden="true"
+                              style={{ color: "#f5c518" }}
+                            />
+                          }
                           style={{
                             color: "#f5c518",
                             fontWeight: "600",
@@ -235,7 +288,12 @@ export default function TabelaJogos({ jogos }) {
                         <Button
                           type="text"
                           aria-label={`Ver detalhes de ${jogo.titulo}`}
-                          icon={<InfoCircleOutlined aria-hidden="true" style={{ color: "#8f98a0" }} />}
+                          icon={
+                            <InfoCircleOutlined
+                              aria-hidden="true"
+                              style={{ color: "#8f98a0" }}
+                            />
+                          }
                           style={{ color: "#8f98a0", padding: "0" }}
                           onClick={() => handleOpenDetails(jogo)}
                         >
