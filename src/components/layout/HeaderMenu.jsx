@@ -1,7 +1,6 @@
-import { useState, useContext, useRef, useEffect } from "react";
+import { useState, useContext } from "react";
 import {
   Layout,
-  Input,
   Drawer,
   Row,
   Col,
@@ -11,7 +10,7 @@ import {
   Dropdown,
   Avatar,
   message,
-  Grid
+  Grid,
 } from "antd";
 import {
   MenuOutlined,
@@ -27,67 +26,29 @@ import {
 import { Link, useNavigate } from "react-router-dom";
 import { AuthContext } from "../../contexts/AuthContext";
 import { GENEROS } from "../../utils/enums";
-
-import db from "../../assets/data.json";
+import BarraPesquisa from "../common/BarraPesquisa";
 
 const { Header } = Layout;
-const { Title, Text } = Typography;
+const { Title } = Typography;
 const { useBreakpoint } = Grid;
 
 export default function HeaderMenu() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [termoBusca, setTermoBusca] = useState("");
-  const [resultadosBusca, setResultadosBusca] = useState([]);
-  const [mostrarDropdown, setMostrarDropdown] = useState(false);
-  const searchContainerRef = useRef(null);
-
   const { user, logout } = useContext(AuthContext);
   const navigate = useNavigate();
   const screens = useBreakpoint();
+
   const isMobile = !screens.lg;
   const isSmallMobile = !screens.sm;
-
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (searchContainerRef.current && !searchContainerRef.current.contains(event.target)) {
-        setMostrarDropdown(false);
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
 
   const handleLogout = () => {
     logout();
     message.success("Você saiu da conta com sucesso!");
+    navigate("/"); // Redireciona para a home ao sair
   };
 
   const showMenu = () => setIsMenuOpen(true);
   const closeMenu = () => setIsMenuOpen(false);
-
-  const handleInputChange = (e) => {
-    const valor = e.target.value;
-    setTermoBusca(valor);
-
-    if (valor.trim() !== "") {
-      const resultados = db.jogos
-        .filter((jogo) => jogo.titulo.toLowerCase().includes(valor.toLowerCase()))
-        .slice(0, 5);
-
-      setResultadosBusca(resultados);
-      setMostrarDropdown(true);
-    } else {
-      setMostrarDropdown(false);
-    }
-  };
-
-  const handleSearch = (value) => {
-    if (value.trim() !== "") {
-      setMostrarDropdown(false);
-      navigate(`/jogos?busca=${encodeURIComponent(value)}`);
-      closeMenu();
-    }
-  };
 
   const colTitleStyle = {
     color: "#fff",
@@ -96,7 +57,6 @@ export default function HeaderMenu() {
     fontSize: "26px",
     fontWeight: "800",
   };
-
   const containerStyle = {
     maxWidth: "1300px",
     margin: "0 auto",
@@ -139,51 +99,12 @@ export default function HeaderMenu() {
   return (
     <>
       <style>{`
-        .mega-menu-link {
-          color: #c7d5e0;
-          display: block;
-          margin-bottom: 16px;
-          font-size: 16px;
-          font-weight: 600;
-          text-decoration: none;
-          transition: color 0.2s;
-        }
-        .mega-menu-link:hover {
-          color: #fff;
-        }
-        .user-dropdown-btn {
-          cursor: pointer;
-          display: flex;
-          align-items: center;
-          gap: 10px;
-          padding: 4px 8px;
-          border-radius: 24px;
-          transition: background 0.3s;
-          background: transparent;
-          border: none;
-        }
-        .user-dropdown-btn:hover {
-          background: rgba(255, 255, 255, 0.05);
-        }
-        
-        .live-search-item {
-          display: flex;
-          align-items: center;
-          gap: 12px;
-          padding: 8px;
-          background-color: #3d4450;
-          border-bottom: 1px solid #2a475e;
-          cursor: pointer;
-          transition: background-color 0.2s;
-          text-decoration: none;
-        }
-        .live-search-item:hover {
-          background-color: #66c0f4; /* Fundo azul ao passar o rato */
-        }
-        .live-search-item:hover .game-title,
-        .live-search-item:hover .game-price {
-          color: #0a141d !important; /* Texto escurece no hover */
-        }
+        .mega-menu-link { color: #c7d5e0; display: block; margin-bottom: 16px; font-size: 16px; font-weight: 600; text-decoration: none; transition: color 0.2s; }
+        .mega-menu-link:hover { color: #fff; }
+        .user-dropdown-btn { cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 4px 8px; border-radius: 24px; transition: background 0.3s; background: transparent; border: none; }
+        .user-dropdown-btn:hover { background: rgba(255, 255, 255, 0.05); }
+        .live-search-item:hover { background-color: #66c0f4 !important; }
+        .live-search-item:hover .game-title { color: #0a141d !important; }
       `}</style>
 
       <Header
@@ -198,12 +119,26 @@ export default function HeaderMenu() {
           flexWrap: isMobile ? "wrap" : "nowrap",
           gap: isMobile ? "12px" : "0",
           paddingTop: isMobile ? "12px" : "0",
-          paddingBottom: isMobile ? "12px" : "0"
+          paddingBottom: isMobile ? "12px" : "0",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", flex: isMobile ? "none" : 1 }}>
-          <Space size={isMobile ? "middle" : "large"} style={{ display: "flex", flex: 1, justifyContent: "center" }}>
-            <Link to="/" aria-label="Ir para a página inicial" style={{ display: "flex", alignItems: "center" }}>
+        {/* LOGO E BOTÃO MENU */}
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            flex: isMobile ? "none" : 1,
+          }}
+        >
+          <Space
+            size={isMobile ? "middle" : "large"}
+            style={{ display: "flex", flex: 1, justifyContent: "center" }}
+          >
+            <Link
+              to="/"
+              aria-label="Ir para a página inicial"
+              style={{ display: "flex", alignItems: "center" }}
+            >
               <img
                 src="/src/assets/images/logo.png"
                 alt="IGDb Logo"
@@ -214,7 +149,6 @@ export default function HeaderMenu() {
                 }}
               />
             </Link>
-
             <button
               onClick={showMenu}
               aria-label="Abrir menu principal"
@@ -229,7 +163,7 @@ export default function HeaderMenu() {
                 gap: "8px",
                 fontSize: "18px",
                 fontWeight: "800",
-                padding: 0
+                padding: 0,
               }}
             >
               <MenuOutlined aria-hidden="true" style={{ fontSize: "22px" }} />
@@ -238,8 +172,8 @@ export default function HeaderMenu() {
           </Space>
         </div>
 
+        {/* COMPONENTE DE BUSCA MODULAR */}
         <div
-          ref={searchContainerRef}
           style={{
             flex: isMobile ? "1 1 100%" : 2,
             order: isMobile ? 3 : 2,
@@ -247,67 +181,12 @@ export default function HeaderMenu() {
             justifyContent: "center",
             maxWidth: isMobile ? "100%" : "1000px",
             padding: isMobile ? "0" : "0 24px",
-            position: "relative",
           }}
         >
-          <Input.Search
-            placeholder="Pesquisar jogos, categorias..."
-            enterButton
-            size="large"
-            value={termoBusca}
-            onChange={handleInputChange}
-            onSearch={handleSearch}
-            aria-label="Campo de pesquisa de jogos"
-            style={{ width: "100%" }}
-            onSearch={handleSearch}
-          />
-
-          {mostrarDropdown && resultadosBusca.length > 0 && (
-            <div
-              style={{
-                position: "absolute",
-                top: "100%",
-                left: isMobile ? "0" : "24px",
-                right: isMobile ? "0" : "24px",
-                marginTop: "4px",
-                backgroundColor: "#3d4450",
-                borderRadius: "4px",
-                boxShadow: "0 8px 24px rgba(0,0,0,0.6)",
-                zIndex: 1000,
-                overflow: "hidden",
-              }}
-            >
-              <div style={{ padding: "8px 12px", fontSize: "12px", color: "#8f98a0", textTransform: "uppercase", fontWeight: "bold" }}>
-                Resultados da pesquisa
-              </div>
-
-              {resultadosBusca.map((jogo) => (
-                <Link
-                  key={jogo.id}
-                  to={`/jogo/${jogo.id}`}
-                  className="live-search-item"
-                  onClick={() => {
-                    setMostrarDropdown(false);
-                    setTermoBusca("");
-                  }}
-                >
-                  <img
-                    src={jogo.capa}
-                    alt=""
-                    aria-hidden="true"
-                    style={{ width: "120px", height: "45px", objectFit: "cover", borderRadius: "2px" }}
-                  />
-                  <div style={{ display: "flex", flexDirection: "column", justifyContent: "center" }}>
-                    <Text className="game-title" style={{ color: "#fff", fontWeight: "600", fontSize: "15px", lineHeight: "1.2" }}>
-                      {jogo.titulo}
-                    </Text>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          )}
+          <BarraPesquisa isMobile={isMobile} onSearchComplete={closeMenu} />
         </div>
 
+        {/* ÁREA DO USUÁRIO */}
         <div
           style={{
             display: "flex",
@@ -331,14 +210,24 @@ export default function HeaderMenu() {
                 gap: "8px",
               }}
             >
-              <StarOutlined aria-hidden="true" style={{ fontSize: "20px", color: "#66c0f4" }} />
+              <StarOutlined
+                aria-hidden="true"
+                style={{ fontSize: "20px", color: "#66c0f4" }}
+              />
               {!isMobile && "Minhas Avaliações"}
             </Link>
           )}
 
           {user ? (
-            <Dropdown menu={{ items: userMenuItems }} placement="bottomRight" arrow>
-              <button aria-label="Menu da conta do usuário" className="user-dropdown-btn">
+            <Dropdown
+              menu={{ items: userMenuItems }}
+              placement="bottomRight"
+              arrow
+            >
+              <button
+                aria-label="Menu da conta do usuário"
+                className="user-dropdown-btn"
+              >
                 <Avatar
                   style={{
                     backgroundColor: "#66c0f4",
@@ -349,7 +238,13 @@ export default function HeaderMenu() {
                   {user.nome.charAt(0).toUpperCase()}
                 </Avatar>
                 {!isSmallMobile && (
-                  <span style={{ color: "#fff", fontWeight: "800", fontSize: "15px" }}>
+                  <span
+                    style={{
+                      color: "#fff",
+                      fontWeight: "800",
+                      fontSize: "15px",
+                    }}
+                  >
                     {user.nome.split(" ")[0]}
                   </span>
                 )}
@@ -377,6 +272,7 @@ export default function HeaderMenu() {
         </div>
       </Header>
 
+      {/* GAVETA DO MEGA MENU (Mantida igual, apenas com o código mais focado) */}
       <Drawer
         placement="top"
         closable={false}
@@ -385,47 +281,131 @@ export default function HeaderMenu() {
         height="auto"
         styles={{ body: { background: "#1b2838", padding: "0" } }}
       >
-        <div style={{ padding: isMobile ? "20px" : "30px 40px", borderBottom: "1px solid #2a475e" }}>
-          <div style={{ ...containerStyle, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <Link to="/" onClick={closeMenu} aria-label="Ir para a página inicial" style={{ display: "flex", alignItems: "center" }}>
-              <img src="/src/assets/images/logo.png" alt="IGDb Logo" style={{ height: isMobile ? "40px" : "60px", borderRadius: "6px" }} />
+        <div
+          style={{
+            padding: isMobile ? "20px" : "30px 40px",
+            borderBottom: "1px solid #2a475e",
+          }}
+        >
+          <div
+            style={{
+              ...containerStyle,
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+            }}
+          >
+            <Link
+              to="/"
+              onClick={closeMenu}
+              aria-label="Ir para a página inicial"
+              style={{ display: "flex", alignItems: "center" }}
+            >
+              <img
+                src="/src/assets/images/logo.png"
+                alt="IGDb Logo"
+                style={{
+                  height: isMobile ? "40px" : "60px",
+                  borderRadius: "6px",
+                }}
+              />
             </Link>
             <Button
               shape="circle"
               aria-label="Fechar menu"
-              icon={<CloseOutlined aria-hidden="true" style={{ fontSize: "20px" }} />}
+              icon={
+                <CloseOutlined
+                  aria-hidden="true"
+                  style={{ fontSize: "20px" }}
+                />
+              }
               onClick={closeMenu}
-              style={{ background: "#66c0f4", color: "#000", border: "none", width: "50px", height: "50px" }}
+              style={{
+                background: "#66c0f4",
+                color: "#000",
+                border: "none",
+                width: "50px",
+                height: "50px",
+              }}
             />
           </div>
         </div>
 
-        <nav aria-label="Navegação do Mega Menu" style={{ padding: isMobile ? "30px 20px" : "60px 40px" }}>
+        <nav
+          aria-label="Navegação do Mega Menu"
+          style={{ padding: isMobile ? "30px 20px" : "60px 40px" }}
+        >
           <div style={containerStyle}>
             <Row gutter={[40, 48]} justify="start">
               <Col xs={24} md={6}>
                 <Title level={2} style={colTitleStyle}>
-                  <TrophyOutlined aria-hidden="true" style={{ color: "#66c0f4", marginRight: "12px" }} /> Jogos
+                  <TrophyOutlined
+                    aria-hidden="true"
+                    style={{ color: "#66c0f4", marginRight: "12px" }}
+                  />{" "}
+                  Jogos
                 </Title>
-                <Link to="/jogos?ordem=nota&limite=50" onClick={closeMenu} className="mega-menu-link">Top 50 Melhores Jogos</Link>
-                <Link to="/jogos?modelo=gratuito&ordem=nota&limite=10" onClick={closeMenu} className="mega-menu-link">Top 10 Gratuitos</Link>
-                <Link to="/jogos?modelo=pago&ordem=nota&limite=10" onClick={closeMenu} className="mega-menu-link">Top 10 Pagos</Link>
-                <Link to="/jogos?ordem=recentes&limite=20" onClick={closeMenu} className="mega-menu-link">Lançamentos (Top 20)</Link>
+                <Link
+                  to="/jogos?ordem=nota&limite=50"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  Top 50 Melhores Jogos
+                </Link>
+                <Link
+                  to="/jogos?modelo=gratuito&ordem=nota&limite=10"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  Top 10 Gratuitos
+                </Link>
+                <Link
+                  to="/jogos?modelo=pago&ordem=nota&limite=10"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  Top 10 Pagos
+                </Link>
+                <Link
+                  to="/jogos?ordem=recentes&limite=20"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  Lançamentos (Top 20)
+                </Link>
               </Col>
 
               <Col xs={24} md={12}>
                 <Title level={2} style={colTitleStyle}>
-                  <AppstoreOutlined aria-hidden="true" style={{ color: "#66c0f4", marginRight: "12px" }} /> Categorias
+                  <AppstoreOutlined
+                    aria-hidden="true"
+                    style={{ color: "#66c0f4", marginRight: "12px" }}
+                  />{" "}
+                  Categorias
                 </Title>
                 <Row>
                   <Col span={12}>
                     {categoriasColuna1.map((cat) => (
-                      <Link key={cat} to={`/jogos?categorias=${encodeURIComponent(cat)}`} onClick={closeMenu} className="mega-menu-link">{cat}</Link>
+                      <Link
+                        key={cat}
+                        to={`/jogos?categorias=${encodeURIComponent(cat)}`}
+                        onClick={closeMenu}
+                        className="mega-menu-link"
+                      >
+                        {cat}
+                      </Link>
                     ))}
                   </Col>
                   <Col span={12}>
                     {categoriasColuna2.map((cat) => (
-                      <Link key={cat} to={`/jogos?categorias=${encodeURIComponent(cat)}`} onClick={closeMenu} className="mega-menu-link">{cat}</Link>
+                      <Link
+                        key={cat}
+                        to={`/jogos?categorias=${encodeURIComponent(cat)}`}
+                        onClick={closeMenu}
+                        className="mega-menu-link"
+                      >
+                        {cat}
+                      </Link>
                     ))}
                   </Col>
                 </Row>
@@ -433,13 +413,47 @@ export default function HeaderMenu() {
 
               <Col xs={24} md={6}>
                 <Title level={2} style={colTitleStyle}>
-                  <DesktopOutlined aria-hidden="true" style={{ color: "#66c0f4", marginRight: "12px" }} /> Plataformas
+                  <DesktopOutlined
+                    aria-hidden="true"
+                    style={{ color: "#66c0f4", marginRight: "12px" }}
+                  />{" "}
+                  Plataformas
                 </Title>
-                <Link to="/jogos?plataformas=PC" onClick={closeMenu} className="mega-menu-link">PC (Windows)</Link>
-                <Link to="/jogos?plataformas=PlayStation%205" onClick={closeMenu} className="mega-menu-link">PlayStation 5</Link>
-                <Link to="/jogos?plataformas=PlayStation%204" onClick={closeMenu} className="mega-menu-link">PlayStation 4</Link>
-                <Link to="/jogos?plataformas=Xbox%20Series%20X%2FS" onClick={closeMenu} className="mega-menu-link">Xbox Series X/S</Link>
-                <Link to="/jogos?plataformas=Switch" onClick={closeMenu} className="mega-menu-link">Nintendo Switch</Link>
+                <Link
+                  to="/jogos?plataformas=PC"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  PC (Windows)
+                </Link>
+                <Link
+                  to="/jogos?plataformas=PlayStation%205"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  PlayStation 5
+                </Link>
+                <Link
+                  to="/jogos?plataformas=PlayStation%204"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  PlayStation 4
+                </Link>
+                <Link
+                  to="/jogos?plataformas=Xbox%20Series%20X%2FS"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  Xbox Series X/S
+                </Link>
+                <Link
+                  to="/jogos?plataformas=Switch"
+                  onClick={closeMenu}
+                  className="mega-menu-link"
+                >
+                  Nintendo Switch
+                </Link>
               </Col>
             </Row>
           </div>
