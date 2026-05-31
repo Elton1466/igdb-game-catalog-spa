@@ -1,4 +1,4 @@
-import { useState, useContext } from "react";
+import React, { useState, useContext } from "react";
 import {
   Typography,
   Space,
@@ -150,6 +150,18 @@ export default function MeusDados({ user, isMobile }) {
         footer={null}
         aria-labelledby="titulo-modal-edicao"
         styles={{ body: { padding: "10px 0" } }}
+        modalRender={(node) =>
+          React.cloneElement(node, {
+            style: {
+              ...node.props.style,
+              background: "linear-gradient(180deg, #1e2c3a 0%, #0d131a 100%)",
+              boxShadow:
+                "0 0 80px rgba(87, 153, 239, 0.15), 0 20px 50px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.08)",
+              padding: isMobile ? "50px 20px 30px 20px" : "50px 40px 40px 40px",
+              overflow: "visible",
+            },
+          })
+        }
       >
         <Form
           form={form}

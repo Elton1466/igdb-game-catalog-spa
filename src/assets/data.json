@@ -107,80 +107,450 @@
     }
   ],
   "desenvolvedoras": [
-    { "id": "d1", "nome": "Naughty Dog", "anoFundacao": 1984, "paisOrigem": "Estados Unidos" },
-    { "id": "d2", "nome": "Rockstar Games", "anoFundacao": 1998, "paisOrigem": "Estados Unidos" },
-    { "id": "d3", "nome": "CD Projekt Red", "anoFundacao": 2002, "paisOrigem": "Polônia" },
-    { "id": "d4", "nome": "Santa Monica Studio", "anoFundacao": 1999, "paisOrigem": "Estados Unidos" },
-    { "id": "d5", "nome": "Team Cherry", "anoFundacao": 2014, "paisOrigem": "Austrália" },
-    { "id": "d6", "nome": "Mojang Studios", "anoFundacao": 2009, "paisOrigem": "Suécia" },
-    { "id": "d7", "nome": "Rockstar North", "anoFundacao": 1987, "paisOrigem": "Reino Unido" },
-    { "id": "d8", "nome": "Epic Games", "anoFundacao": 1991, "paisOrigem": "Estados Unidos" },
-    { "id": "d9", "nome": "Re-Logic", "anoFundacao": 2011, "paisOrigem": "Estados Unidos" },
-    { "id": "d10", "nome": "Nintendo EPD", "anoFundacao": 2015, "paisOrigem": "Japão" },
-    { "id": "d11", "nome": "FromSoftware", "anoFundacao": 1986, "paisOrigem": "Japão" },
-    { "id": "d12", "nome": "Bethesda Game Studios", "anoFundacao": 2001, "paisOrigem": "Estados Unidos" },
-    { "id": "d13", "nome": "Larian Studios", "anoFundacao": 1996, "paisOrigem": "Bélgica" },
-    { "id": "d16", "nome": "Valve", "anoFundacao": 1996, "paisOrigem": "Estados Unidos" },
-    { "id": "d17", "nome": "Riot Games", "anoFundacao": 2006, "paisOrigem": "Estados Unidos" },
-    { "id": "d19", "nome": "Infinity Ward / Raven Software", "anoFundacao": 2002, "paisOrigem": "Estados Unidos" },
-    { "id": "d20", "nome": "Blizzard Entertainment", "anoFundacao": 1991, "paisOrigem": "Estados Unidos" },
-    { "id": "d21", "nome": "Respawn Entertainment", "anoFundacao": 2010, "paisOrigem": "Estados Unidos" },
-    { "id": "d23", "nome": "Ubisoft Montreal", "anoFundacao": 1997, "paisOrigem": "Canadá" },
-    { "id": "d24", "nome": "Bungie", "anoFundacao": 1991, "paisOrigem": "Estados Unidos" },
-    { "id": "d25", "nome": "Psyonix", "anoFundacao": 2000, "paisOrigem": "Estados Unidos" },
-    { "id": "d26", "nome": "PUBG Studios", "anoFundacao": 2015, "paisOrigem": "Coreia do Sul" },
-    { "id": "d28", "nome": "Insomniac Games", "anoFundacao": 1994, "paisOrigem": "Estados Unidos" },
-    { "id": "d29", "nome": "Sucker Punch Productions", "anoFundacao": 1997, "paisOrigem": "Estados Unidos" },
-    { "id": "d30", "nome": "Guerrilla Games", "anoFundacao": 2000, "paisOrigem": "Países Baixos" },
-    { "id": "d32", "nome": "Playground Games", "anoFundacao": 2010, "paisOrigem": "Reino Unido" },
-    { "id": "d33", "nome": "Rare", "anoFundacao": 1985, "paisOrigem": "Reino Unido" },
-    { "id": "d36", "nome": "Sora Ltd. / Bandai Namco", "anoFundacao": 2005, "paisOrigem": "Japão" },
-    { "id": "d38", "nome": "ConcernedApe", "anoFundacao": 2012, "paisOrigem": "Estados Unidos" },
-    { "id": "d39", "nome": "Supergiant Games", "anoFundacao": 2009, "paisOrigem": "Estados Unidos" },
-    { "id": "d40", "nome": "Toby Fox", "anoFundacao": 2015, "paisOrigem": "Estados Unidos" },
-    { "id": "d41", "nome": "Extremely OK Games", "anoFundacao": 2012, "paisOrigem": "Canadá" },
-    { "id": "d42", "nome": "Innersloth", "anoFundacao": 2015, "paisOrigem": "Estados Unidos" },
-    { "id": "d44", "nome": "Capcom", "anoFundacao": 1983, "paisOrigem": "Japão" },
-    { "id": "d45", "nome": "Hazelight Studios", "anoFundacao": 2014, "paisOrigem": "Suécia" },
-    { "id": "d46", "nome": "343 Industries", "anoFundacao": 2007, "paisOrigem": "Estados Unidos" },
-    { "id": "d48", "nome": "BioWare", "anoFundacao": 1995, "paisOrigem": "Canadá" },
-    { "id": "d49", "nome": "Atlus", "anoFundacao": 1986, "paisOrigem": "Japão" },
-    { "id": "d52", "nome": "Facepunch Studios", "anoFundacao": 2004, "paisOrigem": "Reino Unido" },
-    { "id": "d53", "nome": "Mega Crit Games", "anoFundacao": 2015, "paisOrigem": "Estados Unidos" },
-    { "id": "d54", "nome": "Maxis", "anoFundacao": 1987, "paisOrigem": "Estados Unidos" },
-    { "id": "d55", "nome": "Unknown Worlds Entertainment", "anoFundacao": 2001, "paisOrigem": "Estados Unidos" },
-    { "id": "d57", "nome": "Motion Twin", "anoFundacao": 2001, "paisOrigem": "França" },
-    { "id": "d58", "nome": "Firaxis Games", "anoFundacao": 1996, "paisOrigem": "Estados Unidos" },
-    { "id": "d59", "nome": "Roblox Corporation", "anoFundacao": 2004, "paisOrigem": "Estados Unidos" },
-    { "id": "d61", "nome": "poncle", "anoFundacao": 2021, "paisOrigem": "Reino Unido" },
-    { "id": "d62", "nome": "The Coalition", "anoFundacao": 2010, "paisOrigem": "Canadá" },
-    { "id": "d64", "nome": "Square Enix", "anoFundacao": 2003, "paisOrigem": "Japão" },
-    { "id": "d66", "nome": "Mobius Digital", "anoFundacao": 2013, "paisOrigem": "Estados Unidos" },
-    { "id": "d67", "nome": "Forgotten Empires", "anoFundacao": 2013, "paisOrigem": "Estados Unidos" },
-    { "id": "d68", "nome": "Bluepoint Games", "anoFundacao": 2006, "paisOrigem": "Estados Unidos" },
-    { "id": "d69", "nome": "Daniel Mullins Games", "anoFundacao": 2016, "paisOrigem": "Canadá" },
-    { "id": "d71", "nome": "Studio MDHR", "anoFundacao": 2013, "paisOrigem": "Canadá" },
-    { "id": "d72", "nome": "Kojima Productions", "anoFundacao": 2005, "paisOrigem": "Japão" },
-    { "id": "d74", "nome": "Nintendo EAD", "anoFundacao": 1983, "paisOrigem": "Japão" },
-    { "id": "d76", "nome": "The Tetris Company", "anoFundacao": 1996, "paisOrigem": "Estados Unidos" },
-    { "id": "d77", "nome": "id Software", "anoFundacao": 1991, "paisOrigem": "Estados Unidos" },
-    { "id": "d78", "nome": "Irrational Games", "anoFundacao": 1997, "paisOrigem": "Estados Unidos" },
-    { "id": "d79", "nome": "NetherRealm Studios", "anoFundacao": 2010, "paisOrigem": "Estados Unidos" },
-    { "id": "d81", "nome": "Namco", "anoFundacao": 1955, "paisOrigem": "Japão" },
-    { "id": "d82", "nome": "Konami", "anoFundacao": 1969, "paisOrigem": "Japão" },
-    { "id": "d83", "nome": "Blizzard North", "anoFundacao": 1993, "paisOrigem": "Estados Unidos" },
-    { "id": "d86", "nome": "Team Silent (Konami)", "anoFundacao": 1999, "paisOrigem": "Japão" },
-    { "id": "d88", "nome": "Team Ico", "anoFundacao": 1997, "paisOrigem": "Japão" },
-    { "id": "d89", "nome": "Nintendo R&D1", "anoFundacao": 1970, "paisOrigem": "Japão" },
-    { "id": "d90", "nome": "Square", "anoFundacao": 1986, "paisOrigem": "Japão" },
-    { "id": "d93", "nome": "Obsidian Entertainment", "anoFundacao": 2003, "paisOrigem": "Estados Unidos" },
-    { "id": "d98", "nome": "Rockstar San Diego", "anoFundacao": 1984, "paisOrigem": "Estados Unidos" },
-    { "id": "d99", "nome": "Rocksteady Studios", "anoFundacao": 2004, "paisOrigem": "Reino Unido" },
-    { "id": "d102", "nome": "Sandfall Interactive", "anoFundacao": 2020, "paisOrigem": "França" },
-    { "id": "d105", "nome": "EA Canada", "anoFundacao": 1983, "paisOrigem": "Canadá" },
-    { "id": "d107", "nome": "Ghost Town Games", "anoFundacao": 2015, "paisOrigem": "Reino Unido" },
-    { "id": "d109", "nome": "Game Freak", "anoFundacao": 1989, "paisOrigem": "Japão" },
-    { "id": "d111", "nome": "Hudson Soft", "anoFundacao": 1973, "paisOrigem": "Japão" }
+    {
+      "id": "d1",
+      "nome": "Naughty Dog",
+      "anoFundacao": 1984,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d2",
+      "nome": "Rockstar Games",
+      "anoFundacao": 1998,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d3",
+      "nome": "CD Projekt Red",
+      "anoFundacao": 2002,
+      "paisOrigem": "Polônia"
+    },
+    {
+      "id": "d4",
+      "nome": "Santa Monica Studio",
+      "anoFundacao": 1999,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d5",
+      "nome": "Team Cherry",
+      "anoFundacao": 2014,
+      "paisOrigem": "Austrália"
+    },
+    {
+      "id": "d6",
+      "nome": "Mojang Studios",
+      "anoFundacao": 2009,
+      "paisOrigem": "Suécia"
+    },
+    {
+      "id": "d7",
+      "nome": "Rockstar North",
+      "anoFundacao": 1987,
+      "paisOrigem": "Reino Unido"
+    },
+    {
+      "id": "d8",
+      "nome": "Epic Games",
+      "anoFundacao": 1991,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d9",
+      "nome": "Re-Logic",
+      "anoFundacao": 2011,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d10",
+      "nome": "Nintendo EPD",
+      "anoFundacao": 2015,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d11",
+      "nome": "FromSoftware",
+      "anoFundacao": 1986,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d12",
+      "nome": "Bethesda Game Studios",
+      "anoFundacao": 2001,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d13",
+      "nome": "Larian Studios",
+      "anoFundacao": 1996,
+      "paisOrigem": "Bélgica"
+    },
+    {
+      "id": "d16",
+      "nome": "Valve",
+      "anoFundacao": 1996,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d17",
+      "nome": "Riot Games",
+      "anoFundacao": 2006,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d19",
+      "nome": "Infinity Ward / Raven Software",
+      "anoFundacao": 2002,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d20",
+      "nome": "Blizzard Entertainment",
+      "anoFundacao": 1991,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d21",
+      "nome": "Respawn Entertainment",
+      "anoFundacao": 2010,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d23",
+      "nome": "Ubisoft Montreal",
+      "anoFundacao": 1997,
+      "paisOrigem": "Canadá"
+    },
+    {
+      "id": "d24",
+      "nome": "Bungie",
+      "anoFundacao": 1991,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d25",
+      "nome": "Psyonix",
+      "anoFundacao": 2000,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d26",
+      "nome": "PUBG Studios",
+      "anoFundacao": 2015,
+      "paisOrigem": "Coreia do Sul"
+    },
+    {
+      "id": "d28",
+      "nome": "Insomniac Games",
+      "anoFundacao": 1994,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d29",
+      "nome": "Sucker Punch Productions",
+      "anoFundacao": 1997,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d30",
+      "nome": "Guerrilla Games",
+      "anoFundacao": 2000,
+      "paisOrigem": "Países Baixos"
+    },
+    {
+      "id": "d32",
+      "nome": "Playground Games",
+      "anoFundacao": 2010,
+      "paisOrigem": "Reino Unido"
+    },
+    {
+      "id": "d33",
+      "nome": "Rare",
+      "anoFundacao": 1985,
+      "paisOrigem": "Reino Unido"
+    },
+    {
+      "id": "d36",
+      "nome": "Sora Ltd. / Bandai Namco",
+      "anoFundacao": 2005,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d38",
+      "nome": "ConcernedApe",
+      "anoFundacao": 2012,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d39",
+      "nome": "Supergiant Games",
+      "anoFundacao": 2009,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d40",
+      "nome": "Toby Fox",
+      "anoFundacao": 2015,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d41",
+      "nome": "Extremely OK Games",
+      "anoFundacao": 2012,
+      "paisOrigem": "Canadá"
+    },
+    {
+      "id": "d42",
+      "nome": "Innersloth",
+      "anoFundacao": 2015,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d44",
+      "nome": "Capcom",
+      "anoFundacao": 1983,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d45",
+      "nome": "Hazelight Studios",
+      "anoFundacao": 2014,
+      "paisOrigem": "Suécia"
+    },
+    {
+      "id": "d46",
+      "nome": "343 Industries",
+      "anoFundacao": 2007,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d48",
+      "nome": "BioWare",
+      "anoFundacao": 1995,
+      "paisOrigem": "Canadá"
+    },
+    {
+      "id": "d49",
+      "nome": "Atlus",
+      "anoFundacao": 1986,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d52",
+      "nome": "Facepunch Studios",
+      "anoFundacao": 2004,
+      "paisOrigem": "Reino Unido"
+    },
+    {
+      "id": "d53",
+      "nome": "Mega Crit Games",
+      "anoFundacao": 2015,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d54",
+      "nome": "Maxis",
+      "anoFundacao": 1987,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d55",
+      "nome": "Unknown Worlds Entertainment",
+      "anoFundacao": 2001,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d57",
+      "nome": "Motion Twin",
+      "anoFundacao": 2001,
+      "paisOrigem": "França"
+    },
+    {
+      "id": "d58",
+      "nome": "Firaxis Games",
+      "anoFundacao": 1996,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d59",
+      "nome": "Roblox Corporation",
+      "anoFundacao": 2004,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d61",
+      "nome": "poncle",
+      "anoFundacao": 2021,
+      "paisOrigem": "Reino Unido"
+    },
+    {
+      "id": "d62",
+      "nome": "The Coalition",
+      "anoFundacao": 2010,
+      "paisOrigem": "Canadá"
+    },
+    {
+      "id": "d64",
+      "nome": "Square Enix",
+      "anoFundacao": 2003,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d66",
+      "nome": "Mobius Digital",
+      "anoFundacao": 2013,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d67",
+      "nome": "Forgotten Empires",
+      "anoFundacao": 2013,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d68",
+      "nome": "Bluepoint Games",
+      "anoFundacao": 2006,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d69",
+      "nome": "Daniel Mullins Games",
+      "anoFundacao": 2016,
+      "paisOrigem": "Canadá"
+    },
+    {
+      "id": "d71",
+      "nome": "Studio MDHR",
+      "anoFundacao": 2013,
+      "paisOrigem": "Canadá"
+    },
+    {
+      "id": "d72",
+      "nome": "Kojima Productions",
+      "anoFundacao": 2005,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d74",
+      "nome": "Nintendo EAD",
+      "anoFundacao": 1983,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d76",
+      "nome": "The Tetris Company",
+      "anoFundacao": 1996,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d77",
+      "nome": "id Software",
+      "anoFundacao": 1991,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d78",
+      "nome": "Irrational Games",
+      "anoFundacao": 1997,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d79",
+      "nome": "NetherRealm Studios",
+      "anoFundacao": 2010,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d81",
+      "nome": "Namco",
+      "anoFundacao": 1955,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d82",
+      "nome": "Konami",
+      "anoFundacao": 1969,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d83",
+      "nome": "Blizzard North",
+      "anoFundacao": 1993,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d86",
+      "nome": "Team Silent (Konami)",
+      "anoFundacao": 1999,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d88",
+      "nome": "Team Ico",
+      "anoFundacao": 1997,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d89",
+      "nome": "Nintendo R&D1",
+      "anoFundacao": 1970,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d90",
+      "nome": "Square",
+      "anoFundacao": 1986,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d93",
+      "nome": "Obsidian Entertainment",
+      "anoFundacao": 2003,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d98",
+      "nome": "Rockstar San Diego",
+      "anoFundacao": 1984,
+      "paisOrigem": "Estados Unidos"
+    },
+    {
+      "id": "d99",
+      "nome": "Rocksteady Studios",
+      "anoFundacao": 2004,
+      "paisOrigem": "Reino Unido"
+    },
+    {
+      "id": "d102",
+      "nome": "Sandfall Interactive",
+      "anoFundacao": 2020,
+      "paisOrigem": "França"
+    },
+    {
+      "id": "d105",
+      "nome": "EA Canada",
+      "anoFundacao": 1983,
+      "paisOrigem": "Canadá"
+    },
+    {
+      "id": "d107",
+      "nome": "Ghost Town Games",
+      "anoFundacao": 2015,
+      "paisOrigem": "Reino Unido"
+    },
+    {
+      "id": "d109",
+      "nome": "Game Freak",
+      "anoFundacao": 1989,
+      "paisOrigem": "Japão"
+    },
+    {
+      "id": "d111",
+      "nome": "Hudson Soft",
+      "anoFundacao": 1973,
+      "paisOrigem": "Japão"
+    }
   ],
   "jogos": [
     {
@@ -193,7 +563,20 @@
       "plataformas": ["PlayStation 5", "PC"],
       "generos": ["Ação", "Sobrevivência"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_98b476104b239764ba2a3280b1a9e09a24701041.1920x1080.jpg?t=1750959031", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_a80060b89b2c81121c2d7a3fc2a3b13ddc18a0a6.1920x1080.jpg?t=1750959031", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_89fffc2857dcae29dee2a09f1be33d745610e19d.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_f4829000d3677a9b5b2f234482a7deff12b31ac9.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3bed642215856b863799884f6f11671a1ef014d4.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_412d9b0e95b40f3111b5b7d830c4bf6354ed42a6.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ec1a71230d4fb477282fa7f25688af37b702ce49.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ea8b45bb65d05fafa911387df16399ead11e6878.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_1d4757f62cb17a674f451ab18136a87fe5959ad5.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_e67d2ca76b0c8985a3615afb38c21e893df73272.1920x1080.jpg?t=1750959031", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_56a85dbf963bda77e1f9e7aefebbed025f33e6f3.1920x1080.jpg?t=1750959031"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_98b476104b239764ba2a3280b1a9e09a24701041.1920x1080.jpg?t=1750959031",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_a80060b89b2c81121c2d7a3fc2a3b13ddc18a0a6.1920x1080.jpg?t=1750959031",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_89fffc2857dcae29dee2a09f1be33d745610e19d.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_f4829000d3677a9b5b2f234482a7deff12b31ac9.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3bed642215856b863799884f6f11671a1ef014d4.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_412d9b0e95b40f3111b5b7d830c4bf6354ed42a6.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ec1a71230d4fb477282fa7f25688af37b702ce49.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ea8b45bb65d05fafa911387df16399ead11e6878.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_1d4757f62cb17a674f451ab18136a87fe5959ad5.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_e67d2ca76b0c8985a3615afb38c21e893df73272.1920x1080.jpg?t=1750959031",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_56a85dbf963bda77e1f9e7aefebbed025f33e6f3.1920x1080.jpg?t=1750959031"
+      ],
       "notaMedia": 9.9
     },
     {
@@ -206,7 +589,10 @@
       "plataformas": ["PlayStation 4", "Xbox One", "PC"],
       "generos": ["Mundo Aberto", "Ação", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961"
+      ],
       "notaMedia": 9.8
     },
     {
@@ -219,7 +605,10 @@
       "plataformas": ["PlayStation 4", "Xbox One", "PC", "Switch"],
       "generos": ["RPG", "Mundo Aberto"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/ss_112b1e176c1bd271d8a565eacb6feaf90f240bb2.1920x1080.jpg?t=1768303991", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/ss_0901e64e9d4b8ebaea8348c194e7a3644d2d832d.1920x1080.jpg?t=1768303991"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/ss_112b1e176c1bd271d8a565eacb6feaf90f240bb2.1920x1080.jpg?t=1768303991",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/ss_0901e64e9d4b8ebaea8348c194e7a3644d2d832d.1920x1080.jpg?t=1768303991"
+      ],
       "notaMedia": 9.6
     },
     {
@@ -232,7 +621,10 @@
       "plataformas": ["PlayStation 4", "PC"],
       "generos": ["Ação", "Aventura", "Hack and Slash"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_f1bff24d3967a21d303d95e11ed892e3d9113057.1920x1080.jpg?t=1763059412"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_f1bff24d3967a21d303d95e11ed892e3d9113057.1920x1080.jpg?t=1763059412"
+      ],
       "notaMedia": 9.8
     },
     {
@@ -245,7 +637,10 @@
       "plataformas": ["PC", "Switch", "PlayStation 4", "Xbox One"],
       "generos": ["Metroidvania", "Ação", "Indie"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg?t=1776125684", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_a81e4231cc8d55f58b51a4a938898af46503cae5.1920x1080.jpg?t=1776125684"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg?t=1776125684",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_a81e4231cc8d55f58b51a4a938898af46503cae5.1920x1080.jpg?t=1776125684"
+      ],
       "notaMedia": 9.8
     },
     {
@@ -258,7 +653,11 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch", "Mobile"],
       "generos": ["Sandbox", "Sobrevivência"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-US-Bundle-Screenshot-2.png?imwidth=1200", "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-Gallery_OV_6_16x9.jpg?imwidth=1200", "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-Gallery_OV_1_16x9.jpg?imwidth=1200"],
+      "outrasMidias": [
+        "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-US-Bundle-Screenshot-2.png?imwidth=1200",
+        "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-Gallery_OV_6_16x9.jpg?imwidth=1200",
+        "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-Gallery_OV_1_16x9.jpg?imwidth=1200"
+      ],
       "notaMedia": 10.0
     },
     {
@@ -271,7 +670,11 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Ação", "Mundo Aberto"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1765479644", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1765479644", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/0231bf16835cd4f6d83523d76aa8d91cb2dfef9b/ss_0231bf16835cd4f6d83523d76aa8d91cb2dfef9b.1920x1080.jpg?t=1765479644"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1765479644",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1765479644",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/0231bf16835cd4f6d83523d76aa8d91cb2dfef9b/ss_0231bf16835cd4f6d83523d76aa8d91cb2dfef9b.1920x1080.jpg?t=1765479644"
+      ],
       "notaMedia": 9.9
     },
     {
@@ -284,7 +687,11 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch", "Mobile"],
       "generos": ["Battle Royale", "Tiro"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://media.gazetadopovo.com.br/2018/04/7135b631040ae561a7dfb11665b40bbc-gpMedium.jpg", "https://wallpapercave.com/wp/wp2558646.jpg", "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000010192/4fc31dac6fe1c6aa187db5ef89e3048a4da7317ab03098b4c3c4b4a7ce96ba35"],
+      "outrasMidias": [
+        "https://media.gazetadopovo.com.br/2018/04/7135b631040ae561a7dfb11665b40bbc-gpMedium.jpg",
+        "https://wallpapercave.com/wp/wp2558646.jpg",
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000010192/4fc31dac6fe1c6aa187db5ef89e3048a4da7317ab03098b4c3c4b4a7ce96ba35"
+      ],
       "notaMedia": 8.8
     },
     {
@@ -297,7 +704,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch", "Mobile"],
       "generos": ["Sandbox", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/ss_75ea9a7e39eb34b40efa1e6dfd2536098dc4734b.1920x1080.jpg?t=1769844435", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/ss_8c03886f214d2108cafca13845533eaa3d87d83f.1920x1080.jpg?t=1769844435"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/ss_75ea9a7e39eb34b40efa1e6dfd2536098dc4734b.1920x1080.jpg?t=1769844435",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/ss_8c03886f214d2108cafca13845533eaa3d87d83f.1920x1080.jpg?t=1769844435"
+      ],
       "notaMedia": 9.0
     },
     {
@@ -310,7 +720,10 @@
       "plataformas": ["Switch"],
       "generos": ["Aventura", "RPG"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000000025/68f832d604ad2a85fa3dda00ae5345232fe271e01df40a48bb1fb2ed291f92f4, https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000000025/b478fce889ed0237b252978f046884121f6be959f5b4b62e4fc03970bd617647", "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000000025/37559b8fa80cf0708c8dcef23ef4fea9af26d997a7c6f981565bc50eeaa3cc0f"],
+      "outrasMidias": [
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000000025/68f832d604ad2a85fa3dda00ae5345232fe271e01df40a48bb1fb2ed291f92f4, https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000000025/b478fce889ed0237b252978f046884121f6be959f5b4b62e4fc03970bd617647",
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_700/store/software/switch/70010000000025/37559b8fa80cf0708c8dcef23ef4fea9af26d997a7c6f981565bc50eeaa3cc0f"
+      ],
       "notaMedia": 9.4
     },
     {
@@ -323,7 +736,11 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["RPG", "Soulslike"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_e0316c76f8197405c1312d072b84331dd735d60b.1920x1080.jpg?t=1767883716", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg?t=1767883716", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1767883716"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_e0316c76f8197405c1312d072b84331dd735d60b.1920x1080.jpg?t=1767883716",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg?t=1767883716",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1767883716"
+      ],
       "notaMedia": 9.1
     },
     {
@@ -336,7 +753,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["RPG", "Mundo Aberto"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_921ccea650df936a0b14ebd5dd4ecc73c1d2a12d.1920x1080.jpg?t=1753715778", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_d64b646612ab1402bdda8e400672aa0dbcb352ea.1920x1080.jpg?t=1753715778"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_921ccea650df936a0b14ebd5dd4ecc73c1d2a12d.1920x1080.jpg?t=1753715778",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_d64b646612ab1402bdda8e400672aa0dbcb352ea.1920x1080.jpg?t=1753715778"
+      ],
       "notaMedia": 9.0
     },
     {
@@ -349,7 +769,11 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["RPG", "Tático"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_b6a6ee6e046426d08ceea7a4506a1b5f44181543.1920x1080.jpg?t=1777363040", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg?t=1777363040", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg?t=1777363040"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_b6a6ee6e046426d08ceea7a4506a1b5f44181543.1920x1080.jpg?t=1777363040",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg?t=1777363040",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg?t=1777363040"
+      ],
       "notaMedia": 9.4
     },
     {
@@ -362,7 +786,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["RPG", "Soulslike"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_1c0fa39091901496d77cf4cecfea4ffb056d6452.1920x1080.jpg?t=1748630784", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.1920x1080.jpg?t=1748630784"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_1c0fa39091901496d77cf4cecfea4ffb056d6452.1920x1080.jpg?t=1748630784",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.1920x1080.jpg?t=1748630784"
+      ],
       "notaMedia": 9.4
     },
     {
@@ -375,7 +802,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["RPG", "Ficção Científica"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_0e64170751e1ae20ff8fdb7001a8892fd48260e7.1920x1080.jpg?t=1769690377", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1769690377"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_0e64170751e1ae20ff8fdb7001a8892fd48260e7.1920x1080.jpg?t=1769690377",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1769690377"
+      ],
       "notaMedia": 8.5
     },
     {
@@ -388,7 +818,10 @@
       "plataformas": ["PC"],
       "generos": ["Tiro", "FPS", "Multiplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_0f8cf82d019c614760fd20801f2bb4001da7ea77.1920x1080.jpg?t=1749053861", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_796601d9d67faf53486eeb26d0724347cea67ddc.1920x1080.jpg?t=1749053861"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_0f8cf82d019c614760fd20801f2bb4001da7ea77.1920x1080.jpg?t=1749053861",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_796601d9d67faf53486eeb26d0724347cea67ddc.1920x1080.jpg?t=1749053861"
+      ],
       "notaMedia": 9.1
     },
     {
@@ -401,7 +834,10 @@
       "plataformas": ["PC"],
       "generos": ["MOBA", "Multiplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://wiki.leagueoflegends.com/en-us/images/ARAM_Mayhem_Promo.jpg?b10d4", "https://uploads.jovemnerd.com.br/wp-content/uploads/2022/05/league_of_legends_todos_jogos_derivados__fv3w8xt.jpg"],
+      "outrasMidias": [
+        "https://wiki.leagueoflegends.com/en-us/images/ARAM_Mayhem_Promo.jpg?b10d4",
+        "https://uploads.jovemnerd.com.br/wp-content/uploads/2022/05/league_of_legends_todos_jogos_derivados__fv3w8xt.jpg"
+      ],
       "notaMedia": 7.0
     },
     {
@@ -414,7 +850,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Tiro", "FPS", "Multiplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://image.api.playstation.com/vulcan/ap/rnd/202405/2400/9c98fba4828d6739e4c35635f251fb18d81568657a65587f.jpg", "https://s2-g1.glbimg.com/E9-gARRRiFl_4WRQK11ZWN-Vg7w=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/d/A/jze8TURRKhTKz9LfLvRA/valorant1.jpg"],
+      "outrasMidias": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2400/9c98fba4828d6739e4c35635f251fb18d81568657a65587f.jpg",
+        "https://s2-g1.glbimg.com/E9-gARRRiFl_4WRQK11ZWN-Vg7w=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/d/A/jze8TURRKhTKz9LfLvRA/valorant1.jpg"
+      ],
       "notaMedia": 7.2
     },
     {
@@ -427,7 +866,11 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Battle Royale", "FPS"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962663/7df35cb07e68dbcfbc93d25c0af5088b748a4326/ss_7df35cb07e68dbcfbc93d25c0af5088b748a4326.1920x1080.jpg?t=1778886707", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962663/9263884bebe73028931c27e01d1b6f687fe3951e/ss_9263884bebe73028931c27e01d1b6f687fe3951e.1920x1080.jpg?t=1778886707", "https://www.activision.com/content/dam/atvi/activision/atvi-touchui/activision/games/game-details/call-of-duty/warzone/BO6_S3_WZ_Intro_01v2.webp"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962663/7df35cb07e68dbcfbc93d25c0af5088b748a4326/ss_7df35cb07e68dbcfbc93d25c0af5088b748a4326.1920x1080.jpg?t=1778886707",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962663/9263884bebe73028931c27e01d1b6f687fe3951e/ss_9263884bebe73028931c27e01d1b6f687fe3951e.1920x1080.jpg?t=1778886707",
+        "https://www.activision.com/content/dam/atvi/activision/atvi-touchui/activision/games/game-details/call-of-duty/warzone/BO6_S3_WZ_Intro_01v2.webp"
+      ],
       "notaMedia": 8.4
     },
     {
@@ -440,7 +883,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["Tiro", "Herói", "Multiplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/b17b61def60cb8b3f693cb3a6b80152f7963b04e/ss_b17b61def60cb8b3f693cb3a6b80152f7963b04e.1920x1080.jpg?t=1778610036", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/2830b5babd473e7e76fa522d4c1858386d3acfb1/ss_2830b5babd473e7e76fa522d4c1858386d3acfb1.1920x1080.jpg?t=1778610036"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/b17b61def60cb8b3f693cb3a6b80152f7963b04e/ss_b17b61def60cb8b3f693cb3a6b80152f7963b04e.1920x1080.jpg?t=1778610036",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/2830b5babd473e7e76fa522d4c1858386d3acfb1/ss_2830b5babd473e7e76fa522d4c1858386d3acfb1.1920x1080.jpg?t=1778610036"
+      ],
       "notaMedia": 7.9
     },
     {
@@ -453,7 +899,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["Battle Royale", "Tiro"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/c07b405c6272c5dc2f6f25b76591c93ed8711c1d/ss_c07b405c6272c5dc2f6f25b76591c93ed8711c1d.1920x1080.jpg?t=1778502442", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/0ae2c002aa75d0b7309955960181fe402327d330/ss_0ae2c002aa75d0b7309955960181fe402327d330.1920x1080.jpg?t=1778502442"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/c07b405c6272c5dc2f6f25b76591c93ed8711c1d/ss_c07b405c6272c5dc2f6f25b76591c93ed8711c1d.1920x1080.jpg?t=1778502442",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/0ae2c002aa75d0b7309955960181fe402327d330/ss_0ae2c002aa75d0b7309955960181fe402327d330.1920x1080.jpg?t=1778502442"
+      ],
       "notaMedia": 8.9
     },
     {
@@ -466,7 +915,10 @@
       "plataformas": ["PC"],
       "generos": ["MOBA", "Multiplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_e0a92f15a6631a8186df79182d0fe28b5e37d8cb.1920x1080.jpg?t=1769535998", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_86d675fdc73ba10462abb8f5ece7791c5047072c.1920x1080.jpg?t=1769535998"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_e0a92f15a6631a8186df79182d0fe28b5e37d8cb.1920x1080.jpg?t=1769535998",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_86d675fdc73ba10462abb8f5ece7791c5047072c.1920x1080.jpg?t=1769535998"
+      ],
       "notaMedia": 8.3
     },
     {
@@ -479,7 +931,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Tiro Tático", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/2a3e21824e76d17fac4f917bd90234c73a02c930/ss_2a3e21824e76d17fac4f917bd90234c73a02c930.1920x1080.jpg?t=1779209046", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/6fc7824bf53ef82c81304700ebb8708cc710cdf9/ss_6fc7824bf53ef82c81304700ebb8708cc710cdf9.1920x1080.jpg?t=1779209046"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/2a3e21824e76d17fac4f917bd90234c73a02c930/ss_2a3e21824e76d17fac4f917bd90234c73a02c930.1920x1080.jpg?t=1779209046",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/6fc7824bf53ef82c81304700ebb8708cc710cdf9/ss_6fc7824bf53ef82c81304700ebb8708cc710cdf9.1920x1080.jpg?t=1779209046"
+      ],
       "notaMedia": 8.7
     },
     {
@@ -492,7 +947,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Looter Shooter", "MMO"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/ss_c142f5078ace9f5e2eb2c80aa3bf768e156b4ee9.1920x1080.jpg?t=1765904462", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/ss_7fcc82f468fcf8278c7ffa95cebf949bfc6845fc.1920x1080.jpg?t=1765904462"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/ss_c142f5078ace9f5e2eb2c80aa3bf768e156b4ee9.1920x1080.jpg?t=1765904462",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/ss_7fcc82f468fcf8278c7ffa95cebf949bfc6845fc.1920x1080.jpg?t=1765904462"
+      ],
       "notaMedia": 6.6
     },
     {
@@ -505,7 +963,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["Esportes", "Multiplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://uploads.jovemnerd.com.br/wp-content/uploads/Rocket-League-Cross-Plat-MP.jpg", "https://noticias.maisesports.com.br/wp-content/uploads/2020/07/rocket-league-wallpaper-115-1920x1080-1.jpg"],
+      "outrasMidias": [
+        "https://uploads.jovemnerd.com.br/wp-content/uploads/Rocket-League-Cross-Plat-MP.jpg",
+        "https://noticias.maisesports.com.br/wp-content/uploads/2020/07/rocket-league-wallpaper-115-1920x1080-1.jpg"
+      ],
       "notaMedia": 8.9
     },
     {
@@ -518,7 +979,10 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Battle Royale", "Tiro"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.1920x1080.jpg?t=1778634253", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/bf9b3de5896d4ec7ef9531938b26946cded81fdf/ss_bf9b3de5896d4ec7ef9531938b26946cded81fdf.1920x1080.jpg?t=1778634253"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.1920x1080.jpg?t=1778634253",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/bf9b3de5896d4ec7ef9531938b26946cded81fdf/ss_bf9b3de5896d4ec7ef9531938b26946cded81fdf.1920x1080.jpg?t=1778634253"
+      ],
       "notaMedia": 8.2
     },
     {
@@ -531,7 +995,10 @@
       "plataformas": ["PC", "Xbox"],
       "generos": ["Zumbis", "Tiro", "Co-op"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_9488e329bb42d792a059fb44cb7135d25b6262f5.1920x1080.jpg?t=1772742214", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_29b3b4f2a3994c889f6fc12e0781d9d4726ef33f.1920x1080.jpg?t=1772742214"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_9488e329bb42d792a059fb44cb7135d25b6262f5.1920x1080.jpg?t=1772742214",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_29b3b4f2a3994c889f6fc12e0781d9d4726ef33f.1920x1080.jpg?t=1772742214"
+      ],
       "notaMedia": 9.4
     },
     {
@@ -544,7 +1011,17 @@
       "plataformas": ["PlayStation 5", "PC"],
       "generos": ["Ação", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/ss_f4140ba12158b812d9c1adc86c484d8e84b92e92.1920x1080.jpg?t=1763569811", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.1920x1080.jpg?t=1763569811", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.1920x1080.jpg?t=1763569811", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_7ef8bc176702470fdc73f62f8e537c3912e70444.1920x1080.jpg?t=1763569811", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_474a7ffe98998719c22025cc99da1f45dfca025e.1920x1080.jpg?t=1763569811", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b34716a6d4505bfe32f83530e46aac5a5728f441.1920x1080.jpg?t=1763569811", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_0fda7c96ee3f16038559fffa8c2cd7b3ac433c2b.1920x1080.jpg?t=1763569811", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_2fb76f7e76dbddf87715d18ae1bcb5cd1dda5747.1920x1080.jpg?t=1763569811", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_c6a0adf568d91d49a5c0f7f5e4df7e1cef71ee28.1920x1080.jpg?t=1763569811"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/ss_f4140ba12158b812d9c1adc86c484d8e84b92e92.1920x1080.jpg?t=1763569811",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.1920x1080.jpg?t=1763569811",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.1920x1080.jpg?t=1763569811",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_7ef8bc176702470fdc73f62f8e537c3912e70444.1920x1080.jpg?t=1763569811",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_474a7ffe98998719c22025cc99da1f45dfca025e.1920x1080.jpg?t=1763569811",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b34716a6d4505bfe32f83530e46aac5a5728f441.1920x1080.jpg?t=1763569811",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_0fda7c96ee3f16038559fffa8c2cd7b3ac433c2b.1920x1080.jpg?t=1763569811",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_2fb76f7e76dbddf87715d18ae1bcb5cd1dda5747.1920x1080.jpg?t=1763569811",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_c6a0adf568d91d49a5c0f7f5e4df7e1cef71ee28.1920x1080.jpg?t=1763569811"
+      ],
       "notaMedia": 8.5
     },
     {
@@ -557,7 +1034,10 @@
       "plataformas": ["PC", "PlayStation"],
       "generos": ["Ação", "Mundo Aberto"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_bd593bab36968778b95ed4a1a12ec82d2350d351.1920x1080.jpg?t=1763409398", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_d60e16422fc1605181e0fedee3e2cfc1e02c750e.1920x1080.jpg?t=1763409398"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_bd593bab36968778b95ed4a1a12ec82d2350d351.1920x1080.jpg?t=1763409398",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_d60e16422fc1605181e0fedee3e2cfc1e02c750e.1920x1080.jpg?t=1763409398"
+      ],
       "notaMedia": 8.0
     },
     {
@@ -570,7 +1050,10 @@
       "plataformas": ["PC", "PlayStation"],
       "generos": ["RPG", "Ação"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2561580/ss_cf69250b6b7144244fe5ec715a82e9cf52398715.1920x1080.jpg?t=1750952943", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2561580/ss_0e5d0eb8f55e5c201e5bfdaf605ecd20e568771e.1920x1080.jpg?t=1750952943"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2561580/ss_cf69250b6b7144244fe5ec715a82e9cf52398715.1920x1080.jpg?t=1750952943",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2561580/ss_0e5d0eb8f55e5c201e5bfdaf605ecd20e568771e.1920x1080.jpg?t=1750952943"
+      ],
       "notaMedia": 9.0
     },
     {
@@ -960,7 +1443,16 @@
       "plataformas": ["PC", "Xbox"],
       "generos": ["RPG", "Singleplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/ss_aae99c177004bb5ec653d2fcb65a5d30489ec7b8.1920x1080.jpg?t=1778168061", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/ss_c8594798fadfd8e042b2fc8afff7bcf4872c5198.1920x1080.jpg?t=1778168061", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/ss_4887dc140a637684ddcfca518458668409f946dc.1920x1080.jpg?t=1778168061", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_b2821283cb140cd5a6289a8160016b6a60d8f96e.1920x1080.jpg?t=1778168061", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_2288919a390c0147b7d2226354a61452016fd087.1920x1080.jpg?t=1778168061", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_45c1dc3cd5399eb16230ed85dab25ce945c46726.1920x1080.jpg?t=1778168061", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_930710a45c08eaa4c10fa0be7c0663900e1d32f3.1920x1080.jpg?t=1778168061", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_177d2492278d3ccc5b1c58bc96dcb63aacddb1a5.1920x1080.jpg?t=1778168061"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/ss_aae99c177004bb5ec653d2fcb65a5d30489ec7b8.1920x1080.jpg?t=1778168061",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/ss_c8594798fadfd8e042b2fc8afff7bcf4872c5198.1920x1080.jpg?t=1778168061",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/ss_4887dc140a637684ddcfca518458668409f946dc.1920x1080.jpg?t=1778168061",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_b2821283cb140cd5a6289a8160016b6a60d8f96e.1920x1080.jpg?t=1778168061",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_2288919a390c0147b7d2226354a61452016fd087.1920x1080.jpg?t=1778168061",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_45c1dc3cd5399eb16230ed85dab25ce945c46726.1920x1080.jpg?t=1778168061",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_930710a45c08eaa4c10fa0be7c0663900e1d32f3.1920x1080.jpg?t=1778168061",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/ss_177d2492278d3ccc5b1c58bc96dcb63aacddb1a5.1920x1080.jpg?t=1778168061"
+      ],
       "notaMedia": 8.2
     },
     {
@@ -1090,7 +1582,11 @@
       "plataformas": ["PlayStation 4", "PC"],
       "generos": ["Ação", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/e59420593825cddd6c5718561b1ffa44d4086f4d/ss_e59420593825cddd6c5718561b1ffa44d4086f4d.1920x1080.jpg?t=1779309472", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/074469c3a7070c2a821ae984705276028ebf34c2/ss_074469c3a7070c2a821ae984705276028ebf34c2.1920x1080.jpg?t=1779309472", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e/ss_2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e.1920x1080.jpg?t=1779309472"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/e59420593825cddd6c5718561b1ffa44d4086f4d/ss_e59420593825cddd6c5718561b1ffa44d4086f4d.1920x1080.jpg?t=1779309472",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/074469c3a7070c2a821ae984705276028ebf34c2/ss_074469c3a7070c2a821ae984705276028ebf34c2.1920x1080.jpg?t=1779309472",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e/ss_2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e.1920x1080.jpg?t=1779309472"
+      ],
       "notaMedia": 9.6
     },
     {
@@ -1103,7 +1599,11 @@
       "plataformas": ["PC", "PlayStation", "Xbox", "Switch"],
       "generos": ["Ação", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_ae3db08c403209d868e52ae513540e1ba0489302.1920x1080.jpg?t=1709068852", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_1bfaa0d236aa99cdc31234aa7aad314898e3d10e.1920x1080.jpg?t=1709068852", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_615455299355eaf552c638c7ea5b24a8b46e02dd.1920x1080.jpg?t=1709068852"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_ae3db08c403209d868e52ae513540e1ba0489302.1920x1080.jpg?t=1709068852",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_1bfaa0d236aa99cdc31234aa7aad314898e3d10e.1920x1080.jpg?t=1709068852",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_615455299355eaf552c638c7ea5b24a8b46e02dd.1920x1080.jpg?t=1709068852"
+      ],
       "notaMedia": 9.0
     },
     {
@@ -1246,7 +1746,10 @@
       "plataformas": ["PlayStation"],
       "generos": ["Infiltração", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://wallpapercave.com/wp/wp13185209.jpg", "https://images3.alphacoders.com/807/thumb-1920-807746.jpg"],
+      "outrasMidias": [
+        "https://wallpapercave.com/wp/wp13185209.jpg",
+        "https://images3.alphacoders.com/807/thumb-1920-807746.jpg"
+      ],
       "notaMedia": 8.7
     },
     {
@@ -1480,7 +1983,10 @@
       "plataformas": ["PC", "Xbox"],
       "generos": ["Puzzle", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002583.1920x1080.jpg?t=1745368554", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002583.1920x1080.jpg?t=1745368554",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554"
+      ],
       "notaMedia": 9.2
     },
     {
@@ -1493,7 +1999,10 @@
       "plataformas": ["PlayStation 4", "PlayStation 5"],
       "generos": ["Ação", "Sobrevivência", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/0597b93e5e3d50cf6bd64bc8814386cd65f03410/ss_0597b93e5e3d50cf6bd64bc8814386cd65f03410.1920x1080.jpg?t=1750959180", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/aa4fa649806500d3403afb0612f03ec1a6283463/ss_aa4fa649806500d3403afb0612f03ec1a6283463.1920x1080.jpg?t=1750959180"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/0597b93e5e3d50cf6bd64bc8814386cd65f03410/ss_0597b93e5e3d50cf6bd64bc8814386cd65f03410.1920x1080.jpg?t=1750959180",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/aa4fa649806500d3403afb0612f03ec1a6283463/ss_aa4fa649806500d3403afb0612f03ec1a6283463.1920x1080.jpg?t=1750959180"
+      ],
       "notaMedia": 9.7
     },
     {
@@ -1506,7 +2015,17 @@
       "plataformas": ["PC", "PlayStation 5", "Xbox Series X/S"],
       "generos": ["RPG", "Turnos", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_8439c07d7b1f2fcfc6449db5f051f8d0867f4785.1920x1080.jpg?t=1773676780", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_e49800e906e8a0f00707458c836567c933603bac.1920x1080.jpg?t=1773676780", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg?t=1773676780", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_d3a10809f5cc2a8df7773f41acd1493f4fb900ec.1920x1080.jpg?t=1773676780", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_0902af724ac45a9093dee022a7893dc50cbf555e.1920x1080.jpg?t=1773676780", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_b8089016095e6a16e324a59c45b2f24a439bd0b3.1920x1080.jpg?t=1773676780", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_ec16f873c7d14fc4a4f17966b25f9712dc486b4a.1920x1080.jpg?t=1773676780", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_c130295c9e1169dc0c63eaae0618e64d06a88c92.1920x1080.jpg?t=1773676780", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_49ba857fef972f2584e41fa0b46cddbcda8aa30f.1920x1080.jpg?t=1773676780"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_8439c07d7b1f2fcfc6449db5f051f8d0867f4785.1920x1080.jpg?t=1773676780",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_e49800e906e8a0f00707458c836567c933603bac.1920x1080.jpg?t=1773676780",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg?t=1773676780",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_d3a10809f5cc2a8df7773f41acd1493f4fb900ec.1920x1080.jpg?t=1773676780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_0902af724ac45a9093dee022a7893dc50cbf555e.1920x1080.jpg?t=1773676780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_b8089016095e6a16e324a59c45b2f24a439bd0b3.1920x1080.jpg?t=1773676780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_ec16f873c7d14fc4a4f17966b25f9712dc486b4a.1920x1080.jpg?t=1773676780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_c130295c9e1169dc0c63eaae0618e64d06a88c92.1920x1080.jpg?t=1773676780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_49ba857fef972f2584e41fa0b46cddbcda8aa30f.1920x1080.jpg?t=1773676780"
+      ],
       "notaMedia": 8.9
     },
     {
@@ -1525,7 +2044,10 @@
       ],
       "generos": ["Esportes", "Simulação"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://www.gamereactor.eu/media/30/newpes2011_213094b.jpg", "https://i.ytimg.com/vi/F8EJuDPwQmU/maxresdefault.jpg"],
+      "outrasMidias": [
+        "https://www.gamereactor.eu/media/30/newpes2011_213094b.jpg",
+        "https://i.ytimg.com/vi/F8EJuDPwQmU/maxresdefault.jpg"
+      ],
       "notaMedia": 8.9
     },
     {
@@ -1538,7 +2060,14 @@
       "plataformas": ["PC", "Switch", "PlayStation 5", "Xbox Series X/S"],
       "generos": ["Metroidvania", "Ação", "Indie"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg?t=1776125736", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1776125736", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg?t=1776125736", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478/ss_8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478.1920x1080.jpg?t=1776125736", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.1920x1080.jpg?t=1776125736", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e/ss_2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e.1920x1080.jpg?t=1776125736"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg?t=1776125736",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1776125736",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg?t=1776125736",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478/ss_8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478.1920x1080.jpg?t=1776125736",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.1920x1080.jpg?t=1776125736",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e/ss_2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e.1920x1080.jpg?t=1776125736"
+      ],
       "notaMedia": 9.7
     },
     {
@@ -1557,7 +2086,10 @@
       ],
       "generos": ["Esportes", "Simulação"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://ogimg.infoglobo.com.br/in/13436509-43f-4a1/FT1086A/FIFA15_XboxOne_PS4_AuthenticPlayerVisual_Messi1.jpg", "https://store-images.s-microsoft.com/image/apps.38856.63270965257959120.d2717196-83ff-4969-87bf-add2cac6fce3.1a67ae99-2d66-4186-904f-4ffabac55d97?q=90&w=480&h=270"],
+      "outrasMidias": [
+        "https://ogimg.infoglobo.com.br/in/13436509-43f-4a1/FT1086A/FIFA15_XboxOne_PS4_AuthenticPlayerVisual_Messi1.jpg",
+        "https://store-images.s-microsoft.com/image/apps.38856.63270965257959120.d2717196-83ff-4969-87bf-add2cac6fce3.1a67ae99-2d66-4186-904f-4ffabac55d97?q=90&w=480&h=270"
+      ],
       "notaMedia": 9.2
     },
     {
@@ -1570,7 +2102,10 @@
       "plataformas": ["PlayStation 2", "PC", "Xbox"],
       "generos": ["Mundo Aberto", "Ação", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1547000/ss_a274e6069b8a242ea37cfdd37b7a2fb01fae9315.1920x1080.jpg?t=1741117455", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1547000/ss_1a8e1aff75d059f19e3bf673ff2183344bbadbb4.1920x1080.jpg?t=1741117455"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1547000/ss_a274e6069b8a242ea37cfdd37b7a2fb01fae9315.1920x1080.jpg?t=1741117455",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1547000/ss_1a8e1aff75d059f19e3bf673ff2183344bbadbb4.1920x1080.jpg?t=1741117455"
+      ],
       "notaMedia": 9.5
     },
     {
@@ -1583,7 +2118,10 @@
       "plataformas": ["PC", "PlayStation 4", "Xbox One", "Switch"],
       "generos": ["Casual", "Co-op", "Festa"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/ss_2a35c15c78f06dd4f23dab8a1e1917a835d0062d.1920x1080.jpg?t=1778527917", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/ss_11cb84e3a78ffd9ed0b5f65a8306fe80f363587a.1920x1080.jpg?t=1778527917"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/ss_2a35c15c78f06dd4f23dab8a1e1917a835d0062d.1920x1080.jpg?t=1778527917",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/ss_11cb84e3a78ffd9ed0b5f65a8306fe80f363587a.1920x1080.jpg?t=1778527917"
+      ],
       "notaMedia": 8.0
     },
     {
@@ -1596,7 +2134,10 @@
       "plataformas": ["PlayStation 3", "Xbox 360", "PC"],
       "generos": ["Ação", "Aventura", "Furtividade"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_ef44b9f703f71acfdeb728a497390d397084ee35.1920x1080.jpg?t=1682004272", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_dd6a4d319cda32c24a4e16a0a62908e82673f458.1920x1080.jpg?t=1682004272"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_ef44b9f703f71acfdeb728a497390d397084ee35.1920x1080.jpg?t=1682004272",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_dd6a4d319cda32c24a4e16a0a62908e82673f458.1920x1080.jpg?t=1682004272"
+      ],
       "notaMedia": 8.4
     },
     {
@@ -1622,7 +2163,10 @@
       "plataformas": ["PlayStation 3", "Xbox 360", "PC"],
       "generos": ["Ação", "Mundo Aberto", "Tiro"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220240/ss_ea2c0211c7c9d64264b40d715ba0822db96da42c.1920x1080.jpg?t=1752169206", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220240/ss_eed79518c510b7b8ce6fce9d1c350bfcea530993.1920x1080.jpg?t=1752169206"],
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220240/ss_ea2c0211c7c9d64264b40d715ba0822db96da42c.1920x1080.jpg?t=1752169206",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220240/ss_eed79518c510b7b8ce6fce9d1c350bfcea530993.1920x1080.jpg?t=1752169206"
+      ],
       "notaMedia": 8.8
     },
     {
@@ -1639,7 +2183,7 @@
       "notaMedia": 8.5
     }
   ],
-   "avaliacoes": [
+  "avaliacoes": [
     {
       "id": "a1",
       "usuarioId": "u1",
@@ -1652,7 +2196,7 @@
       "id": "a2",
       "usuarioId": "u2",
       "jogoId": "j1",
-      "nota": 8.5,
+      "nota": 8,
       "comentario": "Excelente jogo, mas encontrei alguns pequenos bugs visuais durante a exploração. Fora isso, é incrível.",
       "data": "2023-10-18T09:15:00Z"
     },
@@ -1660,7 +2204,7 @@
       "id": "a3",
       "usuarioId": "u3",
       "jogoId": "j2",
-      "nota": 9.5,
+      "nota": 9,
       "comentario": "A jogabilidade é super fluida e o multiplayer está muito divertido. Recomendo para jogar com os amigos!",
       "data": "2023-11-02T20:45:00Z"
     },
@@ -1711,6 +2255,46 @@
       "nota": 8,
       "comentario": "Combate excelente e bosses muito desafiantes. A curva de aprendizagem é dura, mas compensa.",
       "data": "2024-02-14T19:00:00Z"
+    },
+    {
+      "id": "a10",
+      "usuarioId": "u3",
+      "jogoId": "j1",
+      "nota": 10,
+      "comentario": "",
+      "data": "2024-03-01T10:15:00Z"
+    },
+    {
+      "id": "a11",
+      "usuarioId": "u3",
+      "jogoId": "j4",
+      "nota": 4,
+      "comentario": "Decepcionante.",
+      "data": "2024-03-10T14:20:00Z"
+    },
+    {
+      "id": "a12",
+      "usuarioId": "u3",
+      "jogoId": "j6",
+      "nota": 9,
+      "comentario": "Um dos melhores jogos que já joguei nos últimos anos. A construção de mundo é fenomenal, o design de som te imerge completamente na atmosfera, e o loop de gameplay é extremamente viciante. Passei mais de 100 horas apenas explorando o mapa e fazendo missões secundárias sem nem tocar na campanha principal por um bom tempo. O único ponto negativo é que o inventário pode ficar um pouco confuso de gerenciar no late game, mas nada que estrague a experiência. Recomendo de olhos fechados para qualquer fã do gênero RPG de ação.",
+      "data": "2024-04-05T21:00:00Z"
+    },
+    {
+      "id": "a13",
+      "usuarioId": "u3",
+      "jogoId": "j3",
+      "nota": 7,
+      "comentario": "Bom para passar o tempo, mas não é inesquecível.",
+      "data": "2024-04-20T11:45:00Z"
+    },
+    {
+      "id": "a14",
+      "usuarioId": "u3",
+      "jogoId": "j7",
+      "nota": 2,
+      "comentario": "",
+      "data": "2024-05-12T09:30:00Z"
     }
   ]
 }

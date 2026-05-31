@@ -41,7 +41,7 @@ body {
 
 /* Deixa o tamanho flexível para a transição funcionar */
 .steam-carousel .slick-dots li {
-  width: auto !important; 
+  width: auto !important;
   height: 5px !important;
   margin: 0 4px !important;
 }
@@ -127,12 +127,12 @@ div.modal-avaliacao-igdb .ant-rate-star-zero svg {
 
 /* Largura da barra inteira */
 ::-webkit-scrollbar {
-  width: 8px; 
+  width: 8px;
 }
 
 /* O fundo (a trilha por onde a barra corre) */
 ::-webkit-scrollbar-track {
-  background: transparent; 
+  background: transparent;
 }
 
 /* O "pegador" (a parte que você clica e arrasta) */
@@ -144,4 +144,28 @@ div.modal-avaliacao-igdb .ant-rate-star-zero svg {
 /* Quando passar o mouse por cima do pegador */
 ::-webkit-scrollbar-thumb:hover {
   background: #66c0f4; /* Acende com o seu azul de destaque! */
+}
+
+/* --- ESTILO DA SCROLLBAR VERTICAL (USADA NO COMENTÁRIO) --- */
+.custom-scroll {
+  scrollbar-width: thin; /* Para Firefox */
+  scrollbar-color: #2a475e transparent;
+}
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+/* Fundo transparente igual ao do painel do jogo */
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #2a475e;
+  border-radius: 10px;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #3d6a99; /* Um hover um pouco mais escuro, sem gritar tanto */
+}
+/* Remove as setinhas feias do topo e da base */
+.custom-scroll::-webkit-scrollbar-button {
+  display: none;
 }

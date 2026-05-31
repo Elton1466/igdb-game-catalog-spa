@@ -229,34 +229,6 @@ export default function PainelJogo({ jogo }) {
             }}
           />
 
-          <div style={{ marginBottom: "16px" }}>
-            <p
-              style={{
-                color: "#c7d5e0",
-                fontSize: "15px",
-                lineHeight: "1.5",
-                margin: 0,
-              }}
-            >
-              {jogo.sinopse}
-            </p>
-          </div>
-
-          <div>
-            <p style={{ fontSize: "14px", color: "#8f98a0", margin: 0 }}>
-              Direção / Dev:{" "}
-              <Link
-                to={`/jogos?ordem=nota&desenvolvedora=${desenvolvedoraEncontrada.id}`}
-                aria-label={`Ver mais jogos da desenvolvedora ${desenvolvedoraEncontrada.nome}`}
-                style={{ color: "#66c0f4", transition: "color 0.2s" }}
-                onMouseOver={(e) => (e.currentTarget.style.color = "#008BE8")}
-                onMouseOut={(e) => (e.currentTarget.style.color = "#66c0f4")}
-              >
-                {desenvolvedoraEncontrada.nome}
-              </Link>
-            </p>
-          </div>
-
           <Space
             direction="vertical"
             size="middle"
@@ -331,6 +303,34 @@ export default function PainelJogo({ jogo }) {
               >
                 Avaliar
               </Button>
+            </div>
+
+            <div style={{ marginBottom: "16px" }}>
+              <p
+                style={{
+                  color: "#c7d5e0",
+                  fontSize: "15px",
+                  lineHeight: "1.5",
+                  margin: 0,
+                }}
+              >
+                {jogo.sinopse}
+              </p>
+            </div>
+
+            <div>
+              <p style={{ fontSize: "14px", color: "#8f98a0", margin: 0 }}>
+                Direção / Dev:{" "}
+                <Link
+                  to={`/jogos?ordem=nota&desenvolvedora=${desenvolvedoraEncontrada.id}`}
+                  aria-label={`Ver mais jogos da desenvolvedora ${desenvolvedoraEncontrada.nome}`}
+                  style={{ color: "#66c0f4", transition: "color 0.2s" }}
+                  onMouseOver={(e) => (e.currentTarget.style.color = "#008BE8")}
+                  onMouseOut={(e) => (e.currentTarget.style.color = "#66c0f4")}
+                >
+                  {desenvolvedoraEncontrada.nome}
+                </Link>
+              </p>
             </div>
 
             <div>
