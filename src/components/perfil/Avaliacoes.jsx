@@ -12,6 +12,7 @@ import db from "../../assets/data.json";
 // Importando os modais modulares!
 import ModalAvaliacoes from "../listagem-jogos/ModalAvaliacoes";
 import ModalExclusao from "./ModalExclusao";
+import ModalPesquisaJogo from "./ModalPesquisaJogo";
 
 const { Title, Text, Paragraph } = Typography;
 
@@ -26,6 +27,23 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
   // Estados do Modal de Exclusão
   const [isDeleteModalVisible, setIsDeleteModalVisible] = useState(false);
   const [registroParaDeletar, setRegistroParaDeletar] = useState(null);
+
+  // Estados do Fluxo de Criação (Search -> Create)
+  const [isSearchModalVisible, setIsSearchModalVisible] = useState(false);
+
+  // ==========================================
+  // LÓGICA DO CRUD (CREATE - FLUXO DE NOVA AVALIAÇÃO)
+  // ==========================================
+  const handleOpenSearch = () => {
+    setIsSearchModalVisible(true);
+  };
+
+  const handleSelectGame = (jogoSelecionado) => {
+    setIsSearchModalVisible(false); // Fecha a busca
+    setAvaliacaoParaEditar(null); // Garante que é uma criação (limpa campos antigos)
+    setJogoParaAvaliar(jogoSelecionado); // Define o novo jogo alvo
+    setIsModalAvaliacaoVisible(true); // Abre o formulário de nota/comentário
+  };
 
   // ==========================================
   // LÓGICA DO CRUD (DELETE)
@@ -47,7 +65,6 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
     }
   };
 
-  // Aqui está a correção: ele simplesmente acha o ID, corta da array e atualiza a tabela
   const handleDelete = (idAvaliacao) => {
     const indexDb = db.avaliacoes.findIndex((a) => a.id === idAvaliacao);
     if (indexDb !== -1) db.avaliacoes.splice(indexDb, 1);
@@ -70,6 +87,7 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
     setJogoParaAvaliar(null);
     setAvaliacaoParaEditar(null);
 
+    // Atualiza a tabela caso o modal tenha feito alterações no db.json (Create ou Update)
     if (avaliacoes.length > 0) {
       const usuarioId = avaliacoes[0].usuarioId;
       const avaliacoesAtualizadas = db.avaliacoes
@@ -250,6 +268,7 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
         .custom-scroll::-webkit-scrollbar-button { display: none; }
       `}</style>
 
+      {/* Cabeçalho da Seção */}
       <div
         style={{
           display: "flex",
@@ -278,6 +297,7 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
 
         <Button
           type="primary"
+          onClick={handleOpenSearch} // Ativa a busca ao clicar
           icon={
             <StarOutlined aria-hidden="true" style={{ color: "#0a141d" }} />
           }
@@ -311,7 +331,7 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
         }}
       />
 
-      {/* COMPONENTES MODULARES */}
+      {/* MODAL DE CRIAÇÃO/EDIÇÃO */}
       <ModalAvaliacoes
         jogo={jogoParaAvaliar}
         avaliacao={avaliacaoParaEditar}
@@ -319,11 +339,20 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
         onClose={handleCloseModal}
       />
 
+      {/* MODAL DE CONFIRMAÇÃO DE EXCLUSÃO */}
       <ModalExclusao
         visible={isDeleteModalVisible}
         onClose={cancelDelete}
         onConfirm={confirmDelete}
         tituloJogo={registroParaDeletar?.jogo?.titulo}
+        isMobile={isMobile}
+      />
+
+      {/* NOVO: MODAL DE PESQUISA PARA SELEÇÃO DE UM NOVO JOGO */}
+      <ModalPesquisaJogo
+        visible={isSearchModalVisible}
+        onClose={() => setIsSearchModalVisible(false)}
+        onSelectGame={handleSelectGame}
         isMobile={isMobile}
       />
     </section>

@@ -5,14 +5,17 @@ import db from "../../assets/data.json";
 
 const { Text } = Typography;
 
-export default function BarraPesquisa({ isMobile, onSearchComplete }) {
+export default function BarraPesquisa({
+  isMobile,
+  onSearchComplete,
+  onSelectGame,
+}) {
   const [termoBusca, setTermoBusca] = useState("");
   const [resultadosBusca, setResultadosBusca] = useState([]);
   const [mostrarDropdown, setMostrarDropdown] = useState(false);
   const searchContainerRef = useRef(null);
   const navigate = useNavigate();
 
-  // Fecha o dropdown se o usuário clicar fora
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (
@@ -35,7 +38,7 @@ export default function BarraPesquisa({ isMobile, onSearchComplete }) {
         .filter((jogo) =>
           jogo.titulo.toLowerCase().includes(valor.toLowerCase()),
         )
-        .slice(0, 5); // Limita a 5 resultados rápidos
+        .slice(0, 5);
 
       setResultadosBusca(resultados);
       setMostrarDropdown(true);
@@ -45,10 +48,9 @@ export default function BarraPesquisa({ isMobile, onSearchComplete }) {
   };
 
   const handleSearch = (value) => {
-    if (value.trim() !== "") {
+    if (value.trim() !== "" && !onSelectGame) {
       setMostrarDropdown(false);
       navigate(`/jogos?busca=${encodeURIComponent(value)}`);
-      // Avisa ao componente pai (se existir) que a busca terminou (ex: fechar menu no mobile)
       if (onSearchComplete) onSearchComplete();
     }
   };
@@ -102,12 +104,18 @@ export default function BarraPesquisa({ isMobile, onSearchComplete }) {
           {resultadosBusca.map((jogo) => (
             <Link
               key={jogo.id}
-              to={`/jogo/${jogo.id}`}
+              to={onSelectGame ? "#" : `/jogo/${jogo.id}`}
               className="live-search-item"
               onClick={() => {
-                setMostrarDropdown(false);
-                setTermoBusca("");
-                if (onSearchComplete) onSearchComplete();
+                if (onSelectGame) {
+                  onSelectGame(jogo);
+                  setMostrarDropdown(false);
+                  setTermoBusca("");
+                } else {
+                  setMostrarDropdown(false);
+                  setTermoBusca("");
+                  if (onSearchComplete) onSearchComplete();
+                }
               }}
               style={{
                 display: "flex",
