@@ -1,93 +1,26 @@
 import React, { useState } from "react";
-import { Table, Typography, Space, Button, message } from "antd";
-import {
-  StarFilled,
-  StarOutlined,
-  EditOutlined,
-  DeleteOutlined,
-} from "@ant-design/icons";
+import { Table, Typography, Space, Button } from "antd";
+import { StarFilled, StarOutlined } from "@ant-design/icons";
 import { Link } from "react-router-dom";
 import db from "../../assets/data.json";
 
-// Importando os modais modulares!
-import ModalAvaliacoes from "../listagem-jogos/ModalAvaliacoes";
-import ModalExclusao from "./ModalExclusao";
+// Importando os componentes modulares
 import ModalPesquisaJogo from "./ModalPesquisaJogo";
+import ModalAvaliacoes from "../listagem-jogos/ModalAvaliacoes";
+import AcoesAvaliacao from "../common/AcoesAvaliacao"; // O nosso novo botão inteligente!
 
 const { Title, Text, Paragraph } = Typography;
 
 export default function Avaliacoes({ avaliacoes, isMobile }) {
   const [dadosTabela, setDadosTabela] = useState(avaliacoes);
 
-  // Estados do Modal de Edição/Criação
-  const [isModalAvaliacaoVisible, setIsModalAvaliacaoVisible] = useState(false);
-  const [jogoParaAvaliar, setJogoParaAvaliar] = useState(null);
-  const [avaliacaoParaEditar, setAvaliacaoParaEditar] = useState(null);
-
-  // Estados do Modal de Exclusão
-  const [isDeleteModalVisible, setIsDeleteModalVisible] = useState(false);
-  const [registroParaDeletar, setRegistroParaDeletar] = useState(null);
-
-  // Estados do Fluxo de Criação (Search -> Create)
+  // Estados para o fluxo de NOVA AVALIAÇÃO (Create)
   const [isSearchModalVisible, setIsSearchModalVisible] = useState(false);
+  const [isCreateModalVisible, setIsCreateModalVisible] = useState(false);
+  const [novoJogoAlvo, setNovoJogoAlvo] = useState(null);
 
-  // ==========================================
-  // LÓGICA DO CRUD (CREATE - FLUXO DE NOVA AVALIAÇÃO)
-  // ==========================================
-  const handleOpenSearch = () => {
-    setIsSearchModalVisible(true);
-  };
-
-  const handleSelectGame = (jogoSelecionado) => {
-    setIsSearchModalVisible(false); // Fecha a busca
-    setAvaliacaoParaEditar(null); // Garante que é uma criação (limpa campos antigos)
-    setJogoParaAvaliar(jogoSelecionado); // Define o novo jogo alvo
-    setIsModalAvaliacaoVisible(true); // Abre o formulário de nota/comentário
-  };
-
-  // ==========================================
-  // LÓGICA DO CRUD (DELETE)
-  // ==========================================
-  const openDeleteModal = (record) => {
-    setRegistroParaDeletar(record);
-    setIsDeleteModalVisible(true);
-  };
-
-  const cancelDelete = () => {
-    setIsDeleteModalVisible(false);
-    setRegistroParaDeletar(null);
-  };
-
-  const confirmDelete = () => {
-    if (registroParaDeletar) {
-      handleDelete(registroParaDeletar.id);
-      cancelDelete();
-    }
-  };
-
-  const handleDelete = (idAvaliacao) => {
-    const indexDb = db.avaliacoes.findIndex((a) => a.id === idAvaliacao);
-    if (indexDb !== -1) db.avaliacoes.splice(indexDb, 1);
-
-    setDadosTabela((prev) => prev.filter((item) => item.id !== idAvaliacao));
-    message.success("Avaliação excluída com sucesso!");
-  };
-
-  // ==========================================
-  // LÓGICA DO CRUD (UPDATE - ABRIR MODAL)
-  // ==========================================
-  const handleOpenEdit = (record) => {
-    setJogoParaAvaliar(record.jogo);
-    setAvaliacaoParaEditar(record);
-    setIsModalAvaliacaoVisible(true);
-  };
-
-  const handleCloseModal = () => {
-    setIsModalAvaliacaoVisible(false);
-    setJogoParaAvaliar(null);
-    setAvaliacaoParaEditar(null);
-
-    // Atualiza a tabela caso o modal tenha feito alterações no db.json (Create ou Update)
+  // Recarrega os dados do JSON (Chamado após Create, Update ou Delete)
+  const recarregarDados = () => {
     if (avaliacoes.length > 0) {
       const usuarioId = avaliacoes[0].usuarioId;
       const avaliacoesAtualizadas = db.avaliacoes
@@ -98,6 +31,23 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
         }));
       setDadosTabela(avaliacoesAtualizadas);
     }
+  };
+
+  // ==========================================
+  // LÓGICA DO CREATE (Pesquisa -> Avalia)
+  // ==========================================
+  const handleOpenSearch = () => setIsSearchModalVisible(true);
+
+  const handleSelectGameToCreate = (jogoSelecionado) => {
+    setIsSearchModalVisible(false);
+    setNovoJogoAlvo(jogoSelecionado);
+    setIsCreateModalVisible(true);
+  };
+
+  const handleCloseCreateModal = () => {
+    setIsCreateModalVisible(false);
+    setNovoJogoAlvo(null);
+    recarregarDados(); // Recarrega para mostrar a nova avaliação
   };
 
   // ==========================================
@@ -213,23 +163,12 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
             </Text>
           </Space>
 
-          <Space size="large">
-            <Button
-              type="text"
-              icon={<EditOutlined style={{ fontSize: "20px" }} />}
-              onClick={() => handleOpenEdit(record)}
-              style={{ color: "#66c0f4", padding: 0 }}
-              aria-label="Editar avaliação"
-            />
-            <Button
-              type="text"
-              danger
-              icon={<DeleteOutlined style={{ fontSize: "20px" }} />}
-              style={{ padding: 0 }}
-              aria-label="Remover avaliação"
-              onClick={() => openDeleteModal(record)}
-            />
-          </Space>
+          {/* INJETANDO O COMPONENTE MODULAR DE AÇÕES */}
+          <AcoesAvaliacao
+            avaliacao={record}
+            isMobile={isMobile}
+            onActionComplete={recarregarDados} // Manda recarregar a tabela se editou/apagou
+          />
         </div>
       ),
     },
@@ -242,24 +181,14 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
     >
       <style>{`
         .igdb-card-table .ant-table { background: transparent !important; }
-        .igdb-card-table .ant-table-thead > tr > th {
-          background: transparent !important; color: #8f98a0 !important; border-bottom: 1px solid #2a475e !important;
-          font-weight: 600; text-transform: uppercase; font-size: 12px; letter-spacing: 1px;
-        }
+        .igdb-card-table .ant-table-thead > tr > th { background: rgba(42, 71, 94, 0.2) !important; color: #66c0f4 !important; border-bottom: 2px solid #2a475e !important; font-weight: 700; text-transform: uppercase; font-size: 13px; letter-spacing: 1.5px; padding: 16px 20px !important; }
+        .igdb-card-table .ant-table-thead > tr > th:first-child { border-top-left-radius: 6px !important; border-bottom-left-radius: 6px !important; }
+        .igdb-card-table .ant-table-thead > tr > th:last-child { border-top-right-radius: 6px !important; border-bottom-right-radius: 6px !important; }
         .igdb-card-table table { border-collapse: separate !important; border-spacing: 0 16px !important; }
-        .igdb-card-table .ant-table-tbody > tr > td {
-          background: rgba(26, 31, 38, 0.5) !important;
-          border-top: 1px solid rgba(255, 255, 255, 0.05) !important; border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
-          padding: 20px !important; vertical-align: top;
-        }
-        .igdb-card-table .ant-table-tbody > tr > td:first-child {
-          border-left: 1px solid rgba(255, 255, 255, 0.05) !important; border-top-left-radius: 8px !important; border-bottom-left-radius: 8px !important;
-        }
-        .igdb-card-table .ant-table-tbody > tr > td:last-child {
-          border-right: 1px solid rgba(255, 255, 255, 0.05) !important; border-top-right-radius: 8px !important; border-bottom-right-radius: 8px !important;
-        }
+        .igdb-card-table .ant-table-tbody > tr > td { background: rgba(26, 31, 38, 0.5) !important; border-top: 1px solid rgba(255, 255, 255, 0.05) !important; border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important; padding: 20px !important; vertical-align: top; }
+        .igdb-card-table .ant-table-tbody > tr > td:first-child { border-left: 1px solid rgba(255, 255, 255, 0.05) !important; border-top-left-radius: 8px !important; border-bottom-left-radius: 8px !important; }
+        .igdb-card-table .ant-table-tbody > tr > td:last-child { border-right: 1px solid rgba(255, 255, 255, 0.05) !important; border-top-right-radius: 8px !important; border-bottom-right-radius: 8px !important; }
         .igdb-card-table .ant-table-tbody > tr:hover > td { background: rgba(42, 71, 94, 0.3) !important; }
-        
         .custom-scroll { scrollbar-width: thin; scrollbar-color: #2a475e transparent; }
         .custom-scroll::-webkit-scrollbar { width: 6px; }
         .custom-scroll::-webkit-scrollbar-track { background: transparent; }
@@ -268,7 +197,6 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
         .custom-scroll::-webkit-scrollbar-button { display: none; }
       `}</style>
 
-      {/* Cabeçalho da Seção */}
       <div
         style={{
           display: "flex",
@@ -297,7 +225,7 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
 
         <Button
           type="primary"
-          onClick={handleOpenSearch} // Ativa a busca ao clicar
+          onClick={handleOpenSearch}
           icon={
             <StarOutlined aria-hidden="true" style={{ color: "#0a141d" }} />
           }
@@ -331,29 +259,18 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
         }}
       />
 
-      {/* MODAL DE CRIAÇÃO/EDIÇÃO */}
-      <ModalAvaliacoes
-        jogo={jogoParaAvaliar}
-        avaliacao={avaliacaoParaEditar}
-        visible={isModalAvaliacaoVisible}
-        onClose={handleCloseModal}
-      />
-
-      {/* MODAL DE CONFIRMAÇÃO DE EXCLUSÃO */}
-      <ModalExclusao
-        visible={isDeleteModalVisible}
-        onClose={cancelDelete}
-        onConfirm={confirmDelete}
-        tituloJogo={registroParaDeletar?.jogo?.titulo}
-        isMobile={isMobile}
-      />
-
-      {/* NOVO: MODAL DE PESQUISA PARA SELEÇÃO DE UM NOVO JOGO */}
+      {/* MODAIS DE CRIAÇÃO (CREATE) */}
       <ModalPesquisaJogo
         visible={isSearchModalVisible}
         onClose={() => setIsSearchModalVisible(false)}
-        onSelectGame={handleSelectGame}
+        onSelectGame={handleSelectGameToCreate}
         isMobile={isMobile}
+      />
+      <ModalAvaliacoes
+        jogo={novoJogoAlvo}
+        avaliacao={null}
+        visible={isCreateModalVisible}
+        onClose={handleCloseCreateModal}
       />
     </section>
   );

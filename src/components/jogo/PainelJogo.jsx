@@ -82,7 +82,7 @@ const CustomRightArrow = (props) => {
   );
 };
 
-export default function PainelJogo({ jogo }) {
+export default function PainelJogo({ jogo, onAvaliacaoMudou }) {
   const desenvolvedoraEncontrada = db.desenvolvedoras.find(
     (dev) => dev.id === jogo.desenvolvedoraId,
   );
@@ -357,14 +357,14 @@ export default function PainelJogo({ jogo }) {
         </div>
       </div>
 
-      {/* 2. COMPONENTE MODULAR SUBSTITUINDO AS 60 LINHAS DE CÓDIGO */}
-      <AvaliacoesComunidade avaliacoes={avaliacoesDoJogo} isMobile={isMobile} />
-
       {/* MODAL DE AVALIAÇÃO */}
       <ModalAvaliacoes
         jogo={jogo}
         visible={isModalAvaliacaoVisible}
-        onClose={() => setIsModalAvaliacaoVisible(false)}
+        onClose={() => {
+          setIsModalAvaliacaoVisible(false);
+          if (onAvaliacaoMudou) onAvaliacaoMudou();
+        }}
       />
     </section>
   );

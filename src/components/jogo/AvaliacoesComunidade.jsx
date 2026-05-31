@@ -2,11 +2,22 @@ import { Typography, List, Space, Avatar } from "antd";
 import { StarFilled } from "@ant-design/icons";
 import db from "../../assets/data.json";
 
+// Importa o componente modular que tem o lápis, lixeira e seus respectivos modais
+import AcoesAvaliacao from "../common/AcoesAvaliacao";
+
 const { Title, Text, Paragraph } = Typography;
 
-export default function AvaliacoesComunidade({ avaliacoes, isMobile }) {
+export default function AvaliacoesComunidade({
+  avaliacoes,
+  isMobile,
+  isUsuario,
+  onActionComplete,
+}) {
+  // Se for a seção do usuário logado e não houver avaliação, simplesmente não renderiza a seção
+  if (isUsuario && avaliacoes.length === 0) return null;
+
   return (
-    <div style={{ marginTop: "60px" }}>
+    <div style={{ marginTop: isUsuario ? "30px" : "60px" }}>
       <Title
         level={2}
         style={{
@@ -15,7 +26,9 @@ export default function AvaliacoesComunidade({ avaliacoes, isMobile }) {
           fontSize: isMobile ? "24px" : "28px",
         }}
       >
-        Avaliações da Comunidade ({avaliacoes.length})
+        {isUsuario
+          ? "Sua Avaliação"
+          : `Avaliações da Comunidade (${avaliacoes.length})`}
       </Title>
 
       <List
@@ -34,8 +47,11 @@ export default function AvaliacoesComunidade({ avaliacoes, isMobile }) {
           const usuarioDaAvaliacao = db.usuarios?.find(
             (u) => u.id === aval.usuarioId,
           );
-          const nomeUsuario =
-            usuarioDaAvaliacao?.nome || "Membro da Comunidade";
+
+          // Se for "Sua Avaliação", forçamos o nome para refletir isso visualmente
+          const nomeUsuario = isUsuario
+            ? `${usuarioDaAvaliacao?.nome || "Você"} (Você)`
+            : usuarioDaAvaliacao?.nome || "Membro da Comunidade";
 
           return (
             <div
@@ -62,8 +78,8 @@ export default function AvaliacoesComunidade({ avaliacoes, isMobile }) {
                   <Avatar
                     size={48}
                     style={{
-                      backgroundColor: "#2a475e",
-                      color: "#66c0f4",
+                      backgroundColor: isUsuario ? "#66c0f4" : "#2a475e",
+                      color: isUsuario ? "#0a141d" : "#66c0f4",
                       fontWeight: "bold",
                       fontSize: "20px",
                     }}
@@ -88,22 +104,42 @@ export default function AvaliacoesComunidade({ avaliacoes, isMobile }) {
                   </div>
                 </Space>
 
-                {/* Nota dada */}
-                <Space
+                {/* Bloco da Direita: Nota e (Se for usuário) Botões de Ação */}
+                <div
                   style={{
-                    background: "rgba(245, 197, 24, 0.1)",
-                    padding: "4px 12px",
-                    borderRadius: "16px",
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "flex-end",
+                    gap: "8px",
                   }}
                 >
-                  <StarFilled
-                    aria-hidden="true"
-                    style={{ color: "#f5c518", fontSize: "16px" }}
-                  />
-                  <Text strong style={{ color: "#f5c518", fontSize: "16px" }}>
-                    {aval.nota.toFixed(1)}
-                  </Text>
-                </Space>
+                  <Space
+                    style={{
+                      background: "rgba(245, 197, 24, 0.1)",
+                      padding: "4px 12px",
+                      borderRadius: "16px",
+                    }}
+                  >
+                    <StarFilled
+                      aria-hidden="true"
+                      style={{ color: "#f5c518", fontSize: "16px" }}
+                    />
+                    <Text strong style={{ color: "#f5c518", fontSize: "16px" }}>
+                      {aval.nota.toFixed(1)}
+                    </Text>
+                  </Space>
+
+                  {/* Aqui entra a mágica: Renderiza os botões só se for o dono da avaliação */}
+                  {isUsuario && (
+                    <div style={{ marginTop: "4px" }}>
+                      <AcoesAvaliacao
+                        avaliacao={aval}
+                        isMobile={isMobile}
+                        onActionComplete={onActionComplete} // Passa o recarregamento pra cima
+                      />
+                    </div>
+                  )}
+                </div>
               </div>
 
               {/* Comentário escrito */}
