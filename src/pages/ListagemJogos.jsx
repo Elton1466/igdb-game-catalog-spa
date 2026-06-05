@@ -67,7 +67,6 @@ export default function ListagemJogos() {
 
   if (limiteParam !== "todos") {
     const limiteNum = parseInt(limiteParam, 10);
-    // Só corta a lista se for um número válido
     if (!isNaN(limiteNum) && limiteNum > 0) {
       jogosFiltrados = jogosFiltrados.slice(0, limiteNum);
     }

@@ -9,11 +9,10 @@ const { Title, Text, Paragraph } = Typography;
 const { useBreakpoint } = Grid;
 
 export default function Top10Jogos() {
-  // 1. A MÁGICA: Puxamos as funções prontas do nosso AuthContext!
+
   const { user, toggleFavorito, checkIsFavorito } = useContext(AuthContext);
   const navigate = useNavigate();
-  
-  // (Opcional, mas recomendado) Trazendo de volta a responsividade do Grid que tínhamos feito
+
   const screens = useBreakpoint();
   const isMobile = !screens.md;
 
@@ -21,7 +20,6 @@ export default function Top10Jogos() {
   const top3 = sortedGames.slice(0, 3);
   const bottom7 = sortedGames.slice(3, 10);
 
-  // 2. FUNÇÃO SIMPLIFICADA: O Contexto faz todo o trabalho de salvar no localStorage agora
   const handleToggleFavorito = (e, jogo) => {
     e.preventDefault();
     e.stopPropagation();
@@ -32,10 +30,8 @@ export default function Top10Jogos() {
       return;
     }
 
-    // Chama a função global que criámos no AuthContext
     const result = toggleFavorito(jogo);
-    
-    // Exibe a mensagem correta dependendo se adicionou ou removeu
+
     if (result.isFav) {
       message.success(result.message);
     } else {
@@ -46,7 +42,6 @@ export default function Top10Jogos() {
   const renderTopCard = (jogo, rank, isFirst) => {
     if (!jogo) return null;
 
-    // Usamos a função global do Contexto para ver se o coração deve ficar vermelho
     const isFav = checkIsFavorito(jogo.id);
 
     return (
@@ -198,7 +193,7 @@ export default function Top10Jogos() {
           <div
             style={{
               width: "100%",
-              aspectRatio: "16/9", 
+              aspectRatio: "16/9",
               background: `url(${jogo.capa}) center/cover no-repeat`,
               position: "relative",
             }}
@@ -261,12 +256,11 @@ export default function Top10Jogos() {
           {renderTopCard(top3[2], 3, false)}
         </Col>
       </Row>
-      
+
       {bottom7.length > 0 && (
         <div
           style={{
             display: "grid",
-            // 3. Devolvi a responsividade para os telemóveis aqui!
             gridTemplateColumns: isMobile ? "repeat(2, 1fr)" : "repeat(7, 1fr)",
             gap: "16px",
             marginTop: "16px",

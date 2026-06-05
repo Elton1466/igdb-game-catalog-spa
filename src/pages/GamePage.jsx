@@ -7,7 +7,7 @@ import db from "../assets/data.json";
 import PainelJogo from "../components/jogo/PainelJogo";
 import AvaliacoesComunidade from "../components/jogo/AvaliacoesComunidade";
 import NotFoundPage from "../pages/NotFoundPage";
-import TabelaJogos from "../components/listagem-jogos/TabelaJogos"; // Importação reativada!
+import TabelaJogos from "../components/listagem-jogos/TabelaJogos";
 
 const { Title } = Typography;
 const { useBreakpoint } = Grid;
@@ -20,10 +20,8 @@ export default function GamePage() {
 
   const jogoEncontrado = db.jogos.find((jogo) => jogo.id === id);
 
-  // Estado para armazenar as avaliações da página
   const [avaliacoesDoJogo, setAvaliacoesDoJogo] = useState([]);
 
-  // Função dedicada a buscar as avaliações mais recentes no DB
   const carregarAvaliacoes = () => {
     if (!jogoEncontrado) return;
 
@@ -34,7 +32,6 @@ export default function GamePage() {
     setAvaliacoesDoJogo(avaliacoesAtualizadas);
   };
 
-  // Carrega as avaliações a primeira vez ou quando o ID mudar
   useEffect(() => {
     carregarAvaliacoes();
   }, [id, jogoEncontrado]);
@@ -43,19 +40,14 @@ export default function GamePage() {
     return <NotFoundPage />;
   }
 
-  // =======================================================
-  // LÓGICA: JOGOS RECOMENDADOS (MESMA DESENVOLVEDORA)
-  // =======================================================
-  // Filtra jogos que tenham a mesma desenvolvedora, mas descarta o jogo atual da página
   const jogosRecomendados = db.jogos
     .filter(
       (j) =>
         j.desenvolvedoraId === jogoEncontrado.desenvolvedoraId &&
         j.id !== jogoEncontrado.id,
     )
-    .slice(0, 3); // Limita em 3 recomendações para não poluir a tela
+    .slice(0, 3);
 
-  // Separação das listas de avaliações baseando-se no Estado
   const avaliacaoDoUsuario = user
     ? avaliacoesDoJogo.find((a) => a.usuarioId === user.id)
     : null;
@@ -73,10 +65,9 @@ export default function GamePage() {
         padding: isMobile ? "0 16px" : "0",
       }}
     >
-      {/* SEÇÃO 1: PAINEL DO JOGO (Capa, Infos e Botões de Ação) */}
+      
       <PainelJogo jogo={jogoEncontrado} onAvaliacaoMudou={carregarAvaliacoes} />
 
-      {/* SEÇÃO 2: RECOMENDADOS (Mais jogos da desenvolvedora) */}
       {jogosRecomendados.length > 0 && (
         <div style={{ marginTop: "40px", marginBottom: "20px" }}>
           <Title
@@ -89,12 +80,10 @@ export default function GamePage() {
           >
             Mais jogos da mesma desenvolvedora
           </Title>
-          {/* Chamamos a tabela passando a flag para sumir com o marcador de ranking */}
           <TabelaJogos jogos={jogosRecomendados} esconderRanking={true} />
         </div>
       )}
 
-      {/* SEÇÃO 3: AVALIAÇÃO DO USUÁRIO LOGADO */}
       <AvaliacoesComunidade
         avaliacoes={avaliacaoDoUsuario ? [avaliacaoDoUsuario] : []}
         isMobile={isMobile}
@@ -102,7 +91,6 @@ export default function GamePage() {
         onActionComplete={carregarAvaliacoes}
       />
 
-      {/* SEÇÃO 4: AVALIAÇÕES DA COMUNIDADE */}
       <AvaliacoesComunidade
         avaliacoes={avaliacoesDaComunidade}
         isMobile={isMobile}

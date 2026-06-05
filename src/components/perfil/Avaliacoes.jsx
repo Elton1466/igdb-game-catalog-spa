@@ -4,22 +4,19 @@ import { StarFilled, StarOutlined } from "@ant-design/icons";
 import { Link } from "react-router-dom";
 import db from "../../assets/data.json";
 
-// Importando os componentes modulares
 import ModalPesquisaJogo from "./ModalPesquisaJogo";
 import ModalAvaliacoes from "../listagem-jogos/ModalAvaliacoes";
-import AcoesAvaliacao from "../common/AcoesAvaliacao"; // O nosso novo botão inteligente!
+import AcoesAvaliacao from "../common/AcoesAvaliacao";
 
 const { Title, Text, Paragraph } = Typography;
 
 export default function Avaliacoes({ avaliacoes, isMobile }) {
   const [dadosTabela, setDadosTabela] = useState(avaliacoes);
 
-  // Estados para o fluxo de NOVA AVALIAÇÃO (Create)
   const [isSearchModalVisible, setIsSearchModalVisible] = useState(false);
   const [isCreateModalVisible, setIsCreateModalVisible] = useState(false);
   const [novoJogoAlvo, setNovoJogoAlvo] = useState(null);
 
-  // Recarrega os dados do JSON (Chamado após Create, Update ou Delete)
   const recarregarDados = () => {
     if (avaliacoes.length > 0) {
       const usuarioId = avaliacoes[0].usuarioId;
@@ -33,9 +30,6 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
     }
   };
 
-  // ==========================================
-  // LÓGICA DO CREATE (Pesquisa -> Avalia)
-  // ==========================================
   const handleOpenSearch = () => setIsSearchModalVisible(true);
 
   const handleSelectGameToCreate = (jogoSelecionado) => {
@@ -47,12 +41,9 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
   const handleCloseCreateModal = () => {
     setIsCreateModalVisible(false);
     setNovoJogoAlvo(null);
-    recarregarDados(); // Recarrega para mostrar a nova avaliação
+    recarregarDados();
   };
 
-  // ==========================================
-  // COLUNAS DA TABELA
-  // ==========================================
   const columns = [
     {
       title: "Jogo",
@@ -163,11 +154,10 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
             </Text>
           </Space>
 
-          {/* INJETANDO O COMPONENTE MODULAR DE AÇÕES */}
           <AcoesAvaliacao
             avaliacao={record}
             isMobile={isMobile}
-            onActionComplete={recarregarDados} // Manda recarregar a tabela se editou/apagou
+            onActionComplete={recarregarDados}
           />
         </div>
       ),
@@ -259,7 +249,6 @@ export default function Avaliacoes({ avaliacoes, isMobile }) {
         }}
       />
 
-      {/* MODAIS DE CRIAÇÃO (CREATE) */}
       <ModalPesquisaJogo
         visible={isSearchModalVisible}
         onClose={() => setIsSearchModalVisible(false)}

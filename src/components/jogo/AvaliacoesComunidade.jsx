@@ -2,7 +2,6 @@ import { Typography, List, Space, Avatar } from "antd";
 import { StarFilled } from "@ant-design/icons";
 import db from "../../assets/data.json";
 
-// Importa o componente modular que tem o lápis, lixeira e seus respectivos modais
 import AcoesAvaliacao from "../common/AcoesAvaliacao";
 
 const { Title, Text, Paragraph } = Typography;
@@ -13,7 +12,6 @@ export default function AvaliacoesComunidade({
   isUsuario,
   onActionComplete,
 }) {
-  // Se for a seção do usuário logado e não houver avaliação, simplesmente não renderiza a seção
   if (isUsuario && avaliacoes.length === 0) return null;
 
   return (
@@ -43,12 +41,11 @@ export default function AvaliacoesComunidade({
           ),
         }}
         renderItem={(aval) => {
-          // Busca o nome de quem fez a avaliação
+
           const usuarioDaAvaliacao = db.usuarios?.find(
             (u) => u.id === aval.usuarioId,
           );
 
-          // Se for "Sua Avaliação", forçamos o nome para refletir isso visualmente
           const nomeUsuario = isUsuario
             ? `${usuarioDaAvaliacao?.nome || "Você"} (Você)`
             : usuarioDaAvaliacao?.nome || "Membro da Comunidade";
@@ -73,7 +70,6 @@ export default function AvaliacoesComunidade({
                   marginBottom: "16px",
                 }}
               >
-                {/* Perfil de quem avaliou */}
                 <Space size="middle" align="center">
                   <Avatar
                     size={48}
@@ -104,7 +100,6 @@ export default function AvaliacoesComunidade({
                   </div>
                 </Space>
 
-                {/* Bloco da Direita: Nota e (Se for usuário) Botões de Ação */}
                 <div
                   style={{
                     display: "flex",
@@ -129,20 +124,18 @@ export default function AvaliacoesComunidade({
                     </Text>
                   </Space>
 
-                  {/* Aqui entra a mágica: Renderiza os botões só se for o dono da avaliação */}
                   {isUsuario && (
                     <div style={{ marginTop: "4px" }}>
                       <AcoesAvaliacao
                         avaliacao={aval}
                         isMobile={isMobile}
-                        onActionComplete={onActionComplete} // Passa o recarregamento pra cima
+                        onActionComplete={onActionComplete}
                       />
                     </div>
                   )}
                 </div>
               </div>
 
-              {/* Comentário escrito */}
               <Paragraph
                 style={{
                   color: "#c7d5e0",

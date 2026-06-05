@@ -4,7 +4,6 @@ import { Typography, Tabs, Grid } from "antd";
 import { AuthContext } from "../contexts/AuthContext";
 import db from "../assets/data.json";
 
-// Importando os nossos novos componentes modulares
 import MeusDados from "../components/perfil/MeusDados";
 import Avaliacoes from "../components/perfil/Avaliacoes";
 import Favoritos from "../components/perfil/Favoritos";
@@ -34,7 +33,6 @@ export default function PerfilPage() {
     navigate(`/perfil?tab=${key}`, { replace: true });
   };
 
-  // Preparando dados da Tab 2 (Avaliações)
   const minhasAvaliacoes = db.avaliacoes.filter(
     (avaliacao) => avaliacao.usuarioId === user?.id,
   );
@@ -43,7 +41,6 @@ export default function PerfilPage() {
     return { ...aval, jogo: jogoInfo };
   });
 
-  // Preparando dados da Tab 3 (Favoritos)
   const meusIdsFavoritos = (favoritos || [])
     .filter((fav) => fav.usuarioId === user?.id)
     .map((fav) => fav.jogoId);

@@ -12,7 +12,6 @@ import PrivacidadePage from "./pages/PrivacidadePage";
 import PerfilPage from "./pages/PerfilPage"; 
 import GamePage from "./pages/GamePage"; 
 import NotFoundPage from "./pages/NotFoundPage";
-import TopGames from "./pages/TopGames"
 
 const router = createBrowserRouter([
   {
@@ -22,10 +21,6 @@ const router = createBrowserRouter([
       {
         index: true,
         element: <HomePage />,
-      },
-      {
-        path: "teste",
-        element: <TopGames />,
       },
       {
         path: "jogos",

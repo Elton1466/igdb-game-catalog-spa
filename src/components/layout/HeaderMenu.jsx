@@ -44,7 +44,7 @@ export default function HeaderMenu() {
   const handleLogout = () => {
     logout();
     message.success("Você saiu da conta com sucesso!");
-    navigate("/"); // Redireciona para a home ao sair
+    navigate("/"); 
   };
 
   const showMenu = () => setIsMenuOpen(true);
@@ -122,7 +122,7 @@ export default function HeaderMenu() {
           paddingBottom: isMobile ? "12px" : "0",
         }}
       >
-        {/* LOGO E BOTÃO MENU */}
+        
         <div
           style={{
             display: "flex",
@@ -172,7 +172,7 @@ export default function HeaderMenu() {
           </Space>
         </div>
 
-        {/* COMPONENTE DE BUSCA MODULAR */}
+
         <div
           style={{
             flex: isMobile ? "1 1 100%" : 2,
@@ -186,7 +186,6 @@ export default function HeaderMenu() {
           <BarraPesquisa isMobile={isMobile} onSearchComplete={closeMenu} />
         </div>
 
-        {/* ÁREA DO USUÁRIO */}
         <div
           style={{
             display: "flex",
@@ -272,7 +271,6 @@ export default function HeaderMenu() {
         </div>
       </Header>
 
-      {/* GAVETA DO MEGA MENU (Mantida igual, apenas com o código mais focado) */}
       <Drawer
         placement="top"
         closable={false}

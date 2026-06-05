@@ -66,7 +66,7 @@ export default function FooterMenu() {
                 fontWeight: "900",
                 padding: isMobile ? "16px 24px" : "0 50px",
                 boxShadow: "0 4px 15px rgba(245, 197, 24, 0.3)",
-                whiteSpace: "normal", 
+                whiteSpace: "normal",
               }}
             >
               Faça login para obter mais acesso
@@ -79,7 +79,7 @@ export default function FooterMenu() {
         <Col xs={24} md={6} style={{ textAlign: isMobile ? "center" : "left" }}>
           <img
             src="/src/assets/images/logo.png"
-            alt="Logotipo do IGDb" 
+            alt="Logotipo do IGDb"
             style={{
               height: "70px",
               borderRadius: "8px",

@@ -15,8 +15,9 @@ import imgEstrategia from "../../assets/images/categorias/estrategia.png"
 
 
 const categorias = [
-  { nome: "Ação", 
-    img: imgAcao 
+  {
+    nome: "Ação",
+    img: imgAcao
   },
   {
     nome: "Sobrevivência",
@@ -30,7 +31,8 @@ const categorias = [
     nome: "Aventura",
     img: imgAventura,
   },
-  { nome: "RPG", 
+  {
+    nome: "RPG",
     img: imgRPG
   },
   {
@@ -110,13 +112,13 @@ export default function CategoryCarousel() {
         arrows
         prevArrow={<CategoryLeftArrow />}
         nextArrow={<CategoryRightArrow />}
-        slidesToShow={4} // Mostra 4 categorias por vez
-        slidesToScroll={4} // Passa 4 de uma vez ao clicar na seta
-        className="steam-carousel" // Reutilizamos a classe para pegar a correção das barrinhas limpas!
+        slidesToShow={4}
+        slidesToScroll={4}
+        className="steam-carousel"
       >
         {categorias.map((cat) => (
           <div key={cat.nome}>
-            {/* O padding aqui é o que cria o "gap" entre os cards no Ant Design */}
+
             <div style={{ padding: "0 12px" }}>
               <Link to={`/jogos?categorias=${encodeURIComponent(cat.nome)}`}>
                 <div
@@ -129,7 +131,7 @@ export default function CategoryCarousel() {
                     boxShadow: "0 4px 10px rgba(0,0,0,0.4)",
                     transition: "transform 0.3s ease",
                   }}
-                  // Efeito de hover simples via in-line (o ideal seria CSS, mas funciona perfeitamente para SPA)
+
                   onMouseOver={(e) =>
                     (e.currentTarget.style.transform = "scale(1.03)")
                   }
@@ -137,7 +139,7 @@ export default function CategoryCarousel() {
                     (e.currentTarget.style.transform = "scale(1)")
                   }
                 >
-                  {/* Overlay Escuro / Azulado com a "Etiqueta" Branca da Steam */}
+
                   <div
                     style={{
                       position: "absolute",
@@ -152,7 +154,7 @@ export default function CategoryCarousel() {
                       justifyContent: "center",
                     }}
                   >
-                    {/* A Etiqueta Branca */}
+
                     <div
                       style={{
                         background: "#fff",

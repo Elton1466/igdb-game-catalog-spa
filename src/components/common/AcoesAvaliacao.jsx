@@ -11,28 +11,21 @@ export default function AcoesAvaliacao({
   isMobile,
   onActionComplete,
 }) {
-  // Estados do Modal de Edição
+
   const [isModalAvaliacaoVisible, setIsModalAvaliacaoVisible] = useState(false);
 
-  // Estados do Modal de Exclusão
   const [isDeleteModalVisible, setIsDeleteModalVisible] = useState(false);
 
-  // ==========================================
-  // LÓGICA DO UPDATE (Editar)
-  // ==========================================
   const handleOpenEdit = () => {
     setIsModalAvaliacaoVisible(true);
   };
 
   const handleCloseEdit = () => {
     setIsModalAvaliacaoVisible(false);
-    // Avisa o pai que a edição terminou (para ele recarregar a lista)
+
     if (onActionComplete) onActionComplete();
   };
 
-  // ==========================================
-  // LÓGICA DO DELETE (Excluir)
-  // ==========================================
   const handleOpenDelete = () => {
     setIsDeleteModalVisible(true);
   };
@@ -48,7 +41,7 @@ export default function AcoesAvaliacao({
     message.success("Avaliação excluída com sucesso!");
     setIsDeleteModalVisible(false);
 
-    // Avisa o pai que a exclusão terminou
+
     if (onActionComplete) onActionComplete();
   };
 
@@ -56,7 +49,7 @@ export default function AcoesAvaliacao({
 
   return (
     <>
-      {/* OS BOTÕES */}
+
       <Space size="large">
         <Button
           type="text"
@@ -75,7 +68,6 @@ export default function AcoesAvaliacao({
         />
       </Space>
 
-      {/* OS MODAIS MODULARES AGORA VIVEM AQUI */}
       <ModalAvaliacoes
         jogo={avaliacao.jogo || db.jogos.find((j) => j.id === avaliacao.jogoId)}
         avaliacao={avaliacao}

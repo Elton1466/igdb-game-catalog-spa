@@ -1,7 +1,7 @@
 import { Typography, Space, Checkbox, Radio, Divider, InputNumber } from "antd";
 import { FilterOutlined } from "@ant-design/icons";
 import { GENEROS, PLATAFORMAS, MODELOS_NEGOCIO } from "../../utils/enums";
-import "./FiltrosLaterais.css";
+import "./../../styles/FiltrosLaterais.css";
 
 const { Title, Text } = Typography;
 

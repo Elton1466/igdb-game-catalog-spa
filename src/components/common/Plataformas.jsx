@@ -75,7 +75,7 @@ export default function Plataformas({ plataformas, onClick }) {
         onClick={onClick}
         className="plataforma-icone-link"
         aria-label={`Filtrar por ${plat}`}
-        title={`Filtrar por ${plat}`} 
+        title={`Filtrar por ${plat}`}
       >
         {iconContent}
       </Link>
@@ -96,7 +96,7 @@ export default function Plataformas({ plataformas, onClick }) {
           transform: scale(1.1);
         }
       `}</style>
-      
+
       <Space
         size="middle"
         style={{ display: "flex", alignItems: "center", flexWrap: "wrap" }}

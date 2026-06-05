@@ -115,7 +115,7 @@
     },
     {
       "id": "d2",
-      "nome": "Rockstar Games",
+      "nome": "Rockstar",
       "anoFundacao": 1998,
       "paisOrigem": "Estados Unidos"
     },
@@ -142,12 +142,6 @@
       "nome": "Mojang Studios",
       "anoFundacao": 2009,
       "paisOrigem": "Suécia"
-    },
-    {
-      "id": "d7",
-      "nome": "Rockstar North",
-      "anoFundacao": 1987,
-      "paisOrigem": "Reino Unido"
     },
     {
       "id": "d8",
@@ -510,12 +504,6 @@
       "paisOrigem": "Estados Unidos"
     },
     {
-      "id": "d98",
-      "nome": "Rockstar San Diego",
-      "anoFundacao": 1984,
-      "paisOrigem": "Estados Unidos"
-    },
-    {
       "id": "d99",
       "nome": "Rocksteady Studios",
       "anoFundacao": 2004,
@@ -666,7 +654,7 @@
       "sinopse": "Na vibrante e satírica cidade de Los Santos, as vidas de três criminosos muito diferentes se entrelaçam. Franklin é um jovem traficante em busca de oportunidades, Michael é um ex-assaltante de bancos lidando com uma crise familiar, e Trevor é um psicopata imprevisível. Forçados a trabalhar juntos para sobreviver em um mundo onde não podem confiar em ninguém, eles executam assaltos audaciosos e perigosos que podem definir seus destinos ou custar suas vidas.",
       "dataLancamento": "2013-09-17",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1765479644",
-      "desenvolvedoraId": "d7",
+      "desenvolvedoraId": "d2",
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Ação", "Mundo Aberto"],
       "modeloNegocio": "pago",
@@ -685,7 +673,7 @@
       "capa": "https://tm.ibxk.com.br/2024/08/09/09161428893580.png",
       "desenvolvedoraId": "d8",
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch", "Mobile"],
-      "generos": ["Battle Royale", "Tiro"],
+      "generos": ["Battle Royale", "Tiro", "Ação"],
       "modeloNegocio": "gratuito",
       "outrasMidias": [
         "https://media.gazetadopovo.com.br/2018/04/7135b631040ae561a7dfb11665b40bbc-gpMedium.jpg",
@@ -1066,7 +1054,7 @@
       "plataformas": ["PlayStation 4"],
       "generos": ["RPG", "Soulslike"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpaperaccess.com%2Ffull%2F1111446.jpg&f=1&nofb=1&ipt=f700fbe04f29877bebb72c4ccd601775d0315bd76a69ac79f77415a42351062b", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.psu.com%2Fwp%2Fwp-content%2Fuploads%2F2020%2F09%2FBloodborne-PS4-Wallpaper-22.jpg&f=1&nofb=1&ipt=91cbde89aa3b2253109578aa131f453b56a2215652cee96458853c731f287768"],
       "notaMedia": 7.1
     },
     {
@@ -1079,7 +1067,7 @@
       "plataformas": ["PC", "Xbox"],
       "generos": ["Corrida", "Mundo Aberto"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.1920x1080.jpg?t=1746471508", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_00f0090174380eeaf8753bd3d1028b6772c3aebf.1920x1080.jpg?t=1746471508", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_733100a0e305025cfea4797c14cb55a9e2673521.1920x1080.jpg?t=1746471508", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_4f2da231c28c5cb6a1ed4f62aaad6f51ca4a5c05.1920x1080.jpg?t=1746471508", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_af9712cbc5121307926cb3e7dfc7228d45940557.1920x1080.jpg?t=1746471508"],
       "notaMedia": 8.4
     },
     {
@@ -1092,7 +1080,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Aventura", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.1920x1080.jpg?t=1775816492", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172620/ss_6ea04bdc415c336a195555aec4b97a73a9910fc1.1920x1080.jpg?t=1775816492"],
       "notaMedia": 7.8
     },
     {
@@ -1105,7 +1093,7 @@
       "plataformas": ["Switch"],
       "generos": ["Plataforma", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://wallpapercave.com/wp/wp2247669.jpg", "https://images8.alphacoders.com/864/864376.jpg", "https://c4.wallpaperflare.com/wallpaper/114/211/695/5k-4k-super-mario-odyssey-e3-2017-wallpaper-preview.jpg"],
       "notaMedia": 7.2
     },
     {
@@ -1118,7 +1106,7 @@
       "plataformas": ["Switch"],
       "generos": ["Corrida", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://www.superherotoystore.com/cdn/shop/articles/Blog_Banners_9_4b1f20f7-05b9-4777-9968-49f48dba1a75_1600x.jpg?v=1773763690", "https://images.alphacoders.com/121/thumb-1920-1211326.jpg"],
       "notaMedia": 8.2
     },
     {
@@ -1131,7 +1119,7 @@
       "plataformas": ["Switch"],
       "generos": ["Luta", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://images5.alphacoders.com/928/928292.jpg", "https://static.tweaktown.com/news/6/3/63799_03_super-smash-bros-ultimate-commercial-brings-banner-life.png"],
       "notaMedia": 8.0
     },
     {
@@ -1144,7 +1132,7 @@
       "plataformas": ["Switch"],
       "generos": ["Aventura", "RPG"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://www.gamereactor.eu/media/34/legendzelda_3863423b.jpg", "https://www.dsogaming.com/wp-content/uploads/2023/05/The-Legend-of-Zelda-Tears-of-the-Kingdom-feature-2-672x372.jpg"],
       "notaMedia": 9.2
     },
     {
@@ -1157,7 +1145,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch", "Mobile"],
       "generos": ["Simulação", "RPG"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg?t=1754692865", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_9ac899fe2cda15d48b0549bba77ef8c4a090a71c.1920x1080.jpg?t=1754692865", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_4fa0866709ede3753fdf2745349b528d5e8c4054.1920x1080.jpg?t=1754692865"],
       "notaMedia": 9.0
     },
     {
@@ -1170,7 +1158,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["Roguelike", "Ação"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.1920x1080.jpg?t=1758127023"],
       "notaMedia": 7.8
     },
     {
@@ -1183,7 +1171,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["RPG", "Indie"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/ss_6ded97a2c98473ac1e8a2b3c1419d93fb31b1186.1920x1080.jpg?t=1757349115", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/ss_b9018c41cea2bdfb150609bedfca99b16a5af02a.1920x1080.jpg?t=1757349115", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/ss_b9ec4c53a8ed37f764649c970757c0a1f4948ec1.1920x1080.jpg?t=1757349115"],
       "notaMedia": 8.9
     },
     {
@@ -1196,7 +1184,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["Plataforma", "Indie"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.1920x1080.jpg?t=1714089525", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.1920x1080.jpg?t=1714089525", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg?t=1714089525"],
       "notaMedia": 8.0
     },
     {
@@ -1209,7 +1197,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch", "Mobile"],
       "generos": ["Dedução Social", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/ss_b7374128e5b786a302a716bca038d604b00ffe46.1920x1080.jpg?t=1757444903", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/ss_719484b5e0314cc2ae43793786448e032056a31d.1920x1080.jpg?t=1757444903", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/ss_ffd9c8926cbd7fce3ca5e5efb4399c47bb196bc8.1920x1080.jpg?t=1757444903"],
       "notaMedia": 7.3
     },
     {
@@ -1222,7 +1210,7 @@
       "plataformas": ["PC", "Xbox", "Switch"],
       "generos": ["Puzzle", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.1920x1080.jpg?t=1745363004", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/ss_6a4f5afdaa98402de9cf0b59fed27bab3256a6f4.1920x1080.jpg?t=1745363004"],
       "notaMedia": 9.0
     },
     {
@@ -1235,7 +1223,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["Terror", "Ação", "Sobrevivência"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2109300/ss_4f89b6690361d2f1895addd84f089f379cb19ab7.1920x1080.jpg?t=1772502990", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2109300/ss_c8126ea6ecb4a32f3960d0bc5bb10c4e5e9d3f31.1920x1080.jpg?t=1772502990", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2109300/ss_3a041d6df70f9b0ac413ad0d7145f0fd9224be4a.1920x1080.jpg?t=1772502990"],
       "notaMedia": 8.1
     },
     {
@@ -1248,7 +1236,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["Aventura", "Co-op"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_3e59753eefaba9a7704a18e902b48e8d38e95e0b.1920x1080.jpg?t=1777395376", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.1920x1080.jpg?t=1777395376", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.1920x1080.jpg?t=1777395376"],
       "notaMedia": 7.9
     },
     {
@@ -1261,7 +1249,7 @@
       "plataformas": ["PC", "Xbox"],
       "generos": ["Tiro", "FPS", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1240440/8f26ccb1035f6244fa8207a95435666d57e9c77f/ss_8f26ccb1035f6244fa8207a95435666d57e9c77f.1920x1080.jpg?t=1774464322", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1240440/11b6e12f4fe97f00ef37d4d9c7b730bfd5d07fdd/ss_11b6e12f4fe97f00ef37d4d9c7b730bfd5d07fdd.1920x1080.jpg?t=1774464322"],
       "notaMedia": 8.5
     },
     {
@@ -1274,7 +1262,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["RPG", "Ação", "Mundo Aberto"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/ss_f7861bd71e6c0c218d8ff69fb1c626aec0d187cf.1920x1080.jpg?t=1764687456", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/ss_910437ac708aed7c028f6e43a6224c633d086b0a.1920x1080.jpg?t=1764687456"],
       "notaMedia": 8.6
     },
     {
@@ -1287,7 +1275,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["RPG", "Ficção Científica"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.1920x1080.jpg?t=1777395134", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/ss_4e226eb092381ba6c4ea9c164a1d18574c993a8a.1920x1080.jpg?t=1777395134"],
       "notaMedia": 6.6
     },
     {
@@ -1300,7 +1288,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation", "Switch"],
       "generos": ["JRPG", "Aventura"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/ss_663171dc3afce8fe987e57e8659f91b69faa39bc.1920x1080.jpg?t=1779145087", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/ss_ddcc016b8e5c434ccbd1a89c0157ce73acf905ae.1920x1080.jpg?t=1779145087"],
       "notaMedia": 6.7
     },
     {
@@ -1313,7 +1301,7 @@
       "plataformas": ["PC", "Xbox", "PlayStation"],
       "generos": ["RPG de Ação", "Co-op"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_a262c53b8629de7c6547933dc0b49d31f4e1b1f1.1920x1080.jpg?t=1773328926", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_6b4986a37c7b5c185a796085c002febcdd5357b5.1920x1080.jpg?t=1773328926"],
       "notaMedia": 5.3
     },
     {
@@ -1326,7 +1314,7 @@
       "plataformas": ["Switch"],
       "generos": ["Simulação Social", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://images2.alphacoders.com/112/1128604.jpg", "https://images.alphacoders.com/136/thumb-1920-1366993.jpeg"],
       "notaMedia": 4.1
     },
     {
@@ -1339,7 +1327,7 @@
       "plataformas": ["PC"],
       "generos": ["Sandbox", "Multiplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://images3.alphacoders.com/557/557525.jpg", "https://images4.alphacoders.com/557/557529.jpg"],
       "notaMedia": 8.9
     },
     {
@@ -1352,7 +1340,7 @@
       "plataformas": ["PC", "PlayStation", "Xbox", "Switch"],
       "generos": ["Roguelike", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/ss_01aa3e7759e457bfbf2422f31c325d7b3ba8a6eb.1920x1080.jpg?t=1774015376"],
       "notaMedia": 2.3
     },
     {
@@ -1365,7 +1353,7 @@
       "plataformas": ["PC", "PlayStation", "Xbox"],
       "generos": ["Simulação", "Singleplayer"],
       "modeloNegocio": "gratuito",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222670/ss_537683e5e29c2d6d02c64aa7321dcb26166f7d82.1920x1080.jpg?t=1778778231", "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222670/ss_2fc938d99a1e87893852cb2d2113478190607941.1920x1080.jpg?t=1778778231"],
       "notaMedia": 8.5
     },
     {
@@ -1642,7 +1630,7 @@
       "plataformas": ["SNES"],
       "generos": ["Plataforma", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://www.tecstudio.com.br/wp-content/uploads/2016/03/SuperMarioWorld_CED.jpg", "https://oldback.com.br/wp-content/uploads/2024/08/marioworld_660-2.jpg"],
       "notaMedia": 9.6
     },
     {
@@ -1720,7 +1708,7 @@
       "plataformas": ["Nintendo 64"],
       "generos": ["Aventura", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://www.dsogaming.com/wp-content/uploads/2026/05/Zelda-Ocarina-of-Time-Unreal-Engine-5.7.4-scaled.jpg", "https://t2.tudocdn.net/616353?w=1920"],
       "notaMedia": 9.5
     },
     {
@@ -1728,7 +1716,7 @@
       "titulo": "Pac-Man",
       "sinopse": "As maravilhas formidáveis inesgotáveis criativas hilárias mágicas criam o labirinto genial viciante colorido fantasmagórico majestoso frenético inquebrável atemporal impecável formidável divertido infinito onde frutas deliciosas e pontos brilhantes devoram os horrores cômicos das perseguições infinitas épicas divertidas felizes formidáveis magistrais atemporais clássicas geniais perfeitas divinas amáveis sorridentes pacíficas mágicas imortais heroicas inigualáveis nostálgicas icônicas épicas perfeitas gloriosas espetaculares.",
       "dataLancamento": "1980-05-22",
-      "capa": "https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.fizzcreations.com/wp-content/uploads/2020/01/PAC-MAN-Banner.jpg",
+      "capa": "https://imgsapp2.correiobraziliense.com.br/app/noticia_127983242361/2015/05/22/484057/20150521194740639550u.jpg",
       "desenvolvedoraId": "d81",
       "plataformas": ["Arcade"],
       "generos": ["Arcade", "Singleplayer"],
@@ -1918,7 +1906,7 @@
       "plataformas": ["SNES"],
       "generos": ["Aventura", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://assets.nintendo.eu/video/private/w_900/mlynbdb0ravsgfiryrne.jpg", "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_thelegendofzeldaalinktothepast/WiiUVC_TheLegendOfZeldaALinkToThePast_09.bmp"],
       "notaMedia": 9.3
     },
     {
@@ -1931,7 +1919,7 @@
       "plataformas": ["Nintendo 64"],
       "generos": ["Plataforma", "Singleplayer"],
       "modeloNegocio": "pago",
-      "outrasMidias": ["link-1", "link-2"],
+      "outrasMidias": ["https://cdn.mos.cms.futurecdn.net/rZqC8wvQ5BdUXJPCbeMie6.jpg", "https://s2-techtudo.glbimg.com/7AWkXt3GaB0iT7JRCW5soQI_yxc=/0x0:640x458/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2021/7/F/f7gFCqQDakUKp2k9kWPA/2011-05-02-super-mario-64-2.jpg"],
       "notaMedia": 9.5
     },
     {
@@ -1953,7 +1941,7 @@
       "sinopse": "Tira do mapa criminosos no perigoso pôr do sol fronteiriço e no último alento cruel do faroeste.",
       "dataLancamento": "2010-05-18",
       "capa": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch2/70010000112715/23a5df3a860a49ea3d47c037362bed20447ea5ac5ff09c8135f6484db8902a4e",
-      "desenvolvedoraId": "d98",
+      "desenvolvedoraId": "d2",
       "plataformas": ["PlayStation 3", "Xbox 360"],
       "generos": ["Ação", "Singleplayer"],
       "modeloNegocio": "pago",
@@ -2098,7 +2086,7 @@
       "sinopse": "Início dos anos 90. Após sua mãe ser assassinada, Carl 'CJ' Johnson volta para casa em Los Santos e é forçado a cruzar o estado de San Andreas para salvar sua família.",
       "dataLancamento": "2004-10-26",
       "capa": "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fgetwallpapers.com%2Fwallpaper%2Ffull%2F3%2Fc%2Fb%2F1120096-large-grand-theft-auto-san-andreas-wallpapers-1920x1200-meizu.jpg&f=1&nofb=1&ipt=c6695ed234242ad6bace4e493d1d03a9dd07388569f44164135ef36c8e069845",
-      "desenvolvedoraId": "d7",
+      "desenvolvedoraId": "d2",
       "plataformas": ["PlayStation 2", "PC", "Xbox"],
       "generos": ["Mundo Aberto", "Ação", "Aventura"],
       "modeloNegocio": "pago",
@@ -2181,120 +2169,669 @@
       "modeloNegocio": "pago",
       "outrasMidias": ["link-1", "link-2"],
       "notaMedia": 8.5
+    },
+    {
+      "id": "j112",
+      "titulo": "Grand Theft Auto",
+      "sinopse": "O clássico inovador que deu início a tudo. Apresentando uma visão de cima para baixo, os jogadores assumem o papel de um criminoso novato em três cidades icônicas: Liberty City, San Andreas e Vice City. Com uma liberdade sem precedentes para roubar carros, causar o caos e completar missões letais por telefones públicos para os chefões do submundo, este título pioneiro chocou o mundo e estabeleceu firmemente as bases originais do amado gênero de ação em mundo aberto.",
+      "dataLancamento": "1997-11-28",
+      "capa": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk__Ztd8mkfd7_FVaJvctbNi_jR1uv9zPcIA&s",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "PC",
+        "PlayStation"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://m.media-amazon.com/images/M/MV5BYTAyNjFjMTQtZGU1Yi00MzBkLTlmNzItNjlhMzNmZmMzMDY0XkEyXkFqcGc@._V1_.jpg",
+        "https://static.wikia.nocookie.net/gtawiki/images/4/47/Gta24_000.png/revision/latest?cb=20100514134508"
+      ],
+      "notaMedia": 6.8
+    },
+    {
+      "id": "j113",
+      "titulo": "Grand Theft Auto 2",
+      "sinopse": "Retornando com a clássica câmera superior, esta grandiosa sequência leva o caos para uma cidade retro-futurista dividida em diferentes setores sombrios e controlados por impiedosas gangues rivais. O jogador deve gerenciar minuciosamente o respeito entre as facções Zaibatsu, Loonies e Yakuza, realizando trabalhos sujos para ganhar dinheiro e prestígio, tudo enquanto tenta sobreviver à implacável, formidável e cada vez mais fortemente armada força policial militarizada.",
+      "dataLancamento": "1999-09-30",
+      "capa": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12180/header.jpg",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "PC",
+        "PlayStation",
+        "Dreamcast"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12180/ss_20b573d82f7cc4b2167d64ab7fde5f44869c3a37.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12180/ss_54dc248d28a5df1e6b3eb8516d259c7be7afbcf1.1920x1080.jpg"
+      ],
+      "notaMedia": 7.0
+    },
+    {
+      "id": "j114",
+      "titulo": "Grand Theft Auto III",
+      "sinopse": "O marco revolucionário absoluto que transportou a gloriosa franquia para o majestoso ambiente tridimensional. Na pele do silencioso e letal Claude, você é friamente traído durante um intenso assalto a banco e deixado para morrer, desencadeando uma violenta e épica jornada de vingança implacável pelos distritos industriais e luxuosos da sombria Liberty City. Com uma narrativa envolvente, estações de rádio satíricas e um mundo vivo e pulsante, o jogo redefiniu para sempre a indústria do entretenimento digital.",
+      "dataLancamento": "2001-10-22",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12100/header.jpg",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "PlayStation 2",
+        "PC",
+        "Xbox"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://s2-techtudo.glbimg.com/wBmDLz_bUjMf4688sRPEVmVZEuI=/404x202/smart/filters:strip_icc()/s.glbimg.com/po/tt2/f/original/2014/09/11/1500cd46012c409512313b030e0a.jpeg",
+        "https://www.forceforgood.co.uk/wp-content/uploads/2012/11/gta22b.jpg"
+      ],
+      "notaMedia": 8.7
+    },
+    {
+      "id": "j115",
+      "titulo": "Grand Theft Auto: Vice City",
+      "sinopse": "Bem-vindo aos vibrantes, incrivelmente neon-iluminados e impiedosos anos 80. O carismático criminoso Tommy Vercetti sai da prisão e é enviado para a ensolarada Vice City, uma metrópole formidável amplamente inspirada em Miami, mergulhada em luxo, corrupção, discotecas cintilantes e cartéis perigosos de drogas. Em uma amarga história de traição, ascensão e poder ao majestoso estilo dos grandes clássicos do cinema, você deve construir um verdadeiro império do zero.",
+      "dataLancamento": "2002-10-29",
+      "capa": "https://images2.alphacoders.com/468/468542.jpg",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "PlayStation 2",
+        "PC",
+        "Xbox"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://play-lh.googleusercontent.com/q3Z04rZK0xj0LsWZo9JZ-RF6FHeqIri-HJpDmNeQ7ObM2xzXZi532gclw37InkgTRVU=w526-h296-rw",
+        "https://cdn2.unrealengine.com/egs-grandtheftautovicecitythedefinitiveedition-rockstargames-g1a-00-1920x1080-a93053f8548a.jpg"
+      ],
+      "notaMedia": 8.5
+    },
+    {
+      "id": "j116",
+      "titulo": "Grand Theft Auto: Liberty City Stories",
+      "sinopse": "Um mergulho nostálgico e formidável no impiedoso submundo criminoso de Liberty City, ambientado brilhantemente alguns anos antes dos eventos icônicos de GTA III. O leal capanga Toni Cipriani retorna à metrópole após um período sombrio de exílio e rapidamente se vê imerso em uma teia letal de disputas cruéis pela liderança da família mafiosa Leone, intensas guerras de gangues territoriais e pura corrupção política.",
+      "dataLancamento": "2005-10-24",
+      "capa": "https://m.media-amazon.com/images/I/61u0Kx1dx5L._AC_UF894,1000_QL80_.jpg",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "PSP",
+        "PlayStation 2"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPh5Tki32EW_JiG1ReiD0dlcV5CZz3F964-g&s",
+        "https://s2-techtudo.glbimg.com/074RfAYbs5-JjPGypybqVDod8nA=/400x0/smart/filters:strip_icc()/s.glbimg.com/po/tt2/f/original/2015/12/17/gta-liberty-city-stories-3.jpg"
+      ],
+      "notaMedia": 7.8
+    },
+    {
+      "id": "j117",
+      "titulo": "Grand Theft Auto: Vice City Stories",
+      "sinopse": "Voltando no tempo para 1984, cerca de dois anos antes da amada e explosiva chegada de Tommy Vercetti na cidade, a envolvente história acompanha o ex-soldado Victor Vance tentando desesperadamente juntar dinheiro para sua família problemática. Arrastado velozmente para o obscuro, brilhante e brutal submundo das drogas e extorsão de Vice City, Vic constrói um vasto império criminoso focado em negócios ilícitos dinâmicos, enfrentando formidáveis gangues de motoqueiros.",
+      "dataLancamento": "2006-10-31",
+      "capa": "https://static.wikia.nocookie.net/grandtheftautow/images/3/3f/Gtavcs.PNG/revision/latest?cb=20110826184329",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "PSP",
+        "PlayStation 2"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://m.media-amazon.com/images/M/MV5BYTk3N2JiNjctZWY0OS00ZTI2LTk2ZjAtMjYzZmMzNGEzNjcyXkEyXkFqcGc@._V1_.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS03K33oF55JEnBf9CzjstGEKFOmjr4BAZApA&s"
+      ],
+      "notaMedia": 7.6
+    },
+    {
+      "id": "j118",
+      "titulo": "Grand Theft Auto IV",
+      "sinopse": "Uma narrativa amarga, incrivelmente madura, sombria e profundamente cinematográfica que acompanha os passos difíceis de Niko Bellic, um marcado imigrante do Leste Europeu que viaja para Liberty City na promessa quebrada do esplêndido 'sonho americano' e em busca de um traidor sanguinário do seu violento passado militar. O impressionante e renovado motor de física introduziu um realismo cru e imponente sem precedentes com tiroteios viscerais majestosos.",
+      "dataLancamento": "2008-04-29",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/capsule_616x353.jpg?t=1721061564",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "PlayStation 3",
+        "Xbox 360",
+        "PC"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://store-images.s-microsoft.com/image/apps.32542.69304479265522151.5b8601c1-35b0-4bad-bcff-f51fb0ce43d8.c79f10c0-c283-400b-ba1e-3d9697084c66?q=90&w=480&h=270",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12210/0000006360.1920x1080.jpg?t=1721061564"
+      ],
+      "notaMedia": 8.8
+    },
+    {
+      "id": "j119",
+      "titulo": "Grand Theft Auto: Chinatown Wars",
+      "sinopse": "O jovem e arrogante Huang Lee chega aos becos movimentados de Liberty City para entregar uma espada ancestral cerimonial e investigar a enigmática e súbita morte de seu pai mafioso. Rapidamente roubado em uma emboscada letal e deixado para morrer nas águas gélidas, ele embarca em uma caçada vibrante e violenta contada no magistral estilo de quadrinhos desenhados à mão, utilizando uma incrível visão isométrica renovada misturando tiroteios precisos e o comércio ilegal das ruas.",
+      "dataLancamento": "2009-03-17",
+      "capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstaticc.sportskeeda.com%2Feditor%2F2023%2F04%2F1eff0-16805041841138-1920.jpg&f=1&nofb=1&ipt=b2ab4d7ab5cfa2f4444324fa24576930ea40b94f2699180731ddc5b6de93c46f",
+      "desenvolvedoraId": "d2",
+      "plataformas": [
+        "Nintendo DS",
+        "PSP",
+        "Mobile"
+      ],
+      "generos": [
+        "Ação",
+        "Mundo Aberto"
+      ],
+      "modeloNegocio": "pago",
+      "outrasMidias": [
+        "https://play-lh.googleusercontent.com/3kx1QHHbhqmjZxDDzR58lMaSpk24qiZarFhm4cng3UGx2xBG8PTnGXh_6L24b1P53w=w526-h296-rw",
+        "https://i.guim.co.uk/img/static/sys-images/Technology/Pix/pictures/2009/11/4/1257334813351/Grand-Theft-Auto-Chinatow-001.jpg?width=465&dpr=1&s=none&crop=none"
+      ],
+      "notaMedia": 8.0
     }
   ],
   "avaliacoes": [
     {
       "id": "a1",
       "usuarioId": "u1",
-      "jogoId": "j1",
+      "jogoId": "j101",
       "nota": 10,
-      "comentario": "Obra-prima! A história me prendeu do início ao fim e os gráficos estão absurdos.",
-      "data": "2023-10-15T14:30:00Z"
+      "comentario": "Um jogo fantástico, com uma história corajosa e mecanicamente impecável.",
+      "data": "2024-01-10T14:20:00Z"
     },
     {
       "id": "a2",
       "usuarioId": "u2",
-      "jogoId": "j1",
-      "nota": 8,
-      "comentario": "Excelente jogo, mas encontrei alguns pequenos bugs visuais durante a exploração. Fora isso, é incrível.",
-      "data": "2023-10-18T09:15:00Z"
+      "jogoId": "j101",
+      "nota": 10,
+      "comentario": "A jogabilidade e a inteligência artificial dos inimigos são um absurdo de tão bons.",
+      "data": "2024-01-12T09:15:00Z"
     },
     {
       "id": "a3",
       "usuarioId": "u3",
-      "jogoId": "j2",
-      "nota": 9,
-      "comentario": "A jogabilidade é super fluida e o multiplayer está muito divertido. Recomendo para jogar com os amigos!",
-      "data": "2023-11-02T20:45:00Z"
+      "jogoId": "j101",
+      "nota": 8,
+      "comentario": "História muito divisiva, mas o gameplay e o mundo me prenderam do início ao fim.",
+      "data": "2024-01-15T18:45:00Z"
     },
     {
       "id": "a4",
       "usuarioId": "u4",
-      "jogoId": "j3",
-      "nota": 5,
-      "comentario": "Fiquei um bocado dececionado. As missões são muito repetitivas e a história não me cativou nada.",
-      "data": "2023-11-10T16:20:00Z"
+      "jogoId": "j101",
+      "nota": 9,
+      "comentario": "Visualmente é um dos jogos mais bonitos que já joguei. Expressões faciais perfeitas.",
+      "data": "2024-01-18T11:30:00Z"
     },
     {
       "id": "a5",
-      "usuarioId": "u1",
-      "jogoId": "j2",
-      "nota": 9,
-      "comentario": "Muito bom! Superou as minhas expectativas, especialmente a trilha sonora fantástica.",
-      "data": "2023-11-15T11:05:00Z"
+      "usuarioId": "u5",
+      "jogoId": "j101",
+      "nota": 8,
+      "comentario": "Gráficos impecáveis, mas achei que o ritmo da campanha cai um pouco na metade.",
+      "data": "2024-01-20T21:10:00Z"
     },
     {
       "id": "a6",
-      "usuarioId": "u5",
-      "jogoId": "j1",
-      "nota": 7,
-      "comentario": "É um bom jogo, mas sinceramente esperava mais inovação em relação ao título anterior da franquia.",
-      "data": "2023-12-05T18:30:00Z"
+      "usuarioId": "u6",
+      "jogoId": "j6",
+      "nota": 10,
+      "comentario": "Infinitas possibilidades. Jogo desde criança e não enjoo nunca de construir coisas.",
+      "data": "2024-02-05T10:00:00Z"
     },
     {
       "id": "a7",
-      "usuarioId": "u2",
-      "jogoId": "j4",
-      "nota": 10,
-      "comentario": "Simplesmente perfeito. O mundo aberto é o mais detalhado que já vi. Vale cada cêntimo.",
-      "data": "2024-01-12T22:10:00Z"
+      "usuarioId": "u7",
+      "jogoId": "j6",
+      "nota": 9,
+      "comentario": "Excelente para jogar com os amigos e construir cidades malucas. Muito relaxante.",
+      "data": "2024-02-08T15:20:00Z"
     },
     {
       "id": "a8",
-      "usuarioId": "u6",
-      "jogoId": "j3",
-      "nota": 3,
-      "comentario": "Odeio ser aquele tipo, mas o jogo está injogável no lançamento. Muitos crashes e problemas de performance no PC.",
-      "data": "2024-01-20T08:50:00Z"
+      "usuarioId": "u8",
+      "jogoId": "j6",
+      "nota": 10,
+      "comentario": "A trilha sonora me traz uma paz e uma nostalgia inexplicáveis. Clássico absoluto.",
+      "data": "2024-02-10T19:40:00Z"
     },
     {
       "id": "a9",
-      "usuarioId": "u3",
-      "jogoId": "j5",
+      "usuarioId": "u9",
+      "jogoId": "j6",
       "nota": 8,
-      "comentario": "Combate excelente e bosses muito desafiantes. A curva de aprendizagem é dura, mas compensa.",
-      "data": "2024-02-14T19:00:00Z"
+      "comentario": "O modo sobrevivência é ótimo, mas sinto que o jogo precisa de mais desafios end-game.",
+      "data": "2024-02-12T08:05:00Z"
     },
     {
       "id": "a10",
-      "usuarioId": "u3",
-      "jogoId": "j1",
+      "usuarioId": "u10",
+      "jogoId": "j6",
       "nota": 10,
-      "comentario": "",
-      "data": "2024-03-01T10:15:00Z"
+      "comentario": "O maior sandbox já criado na história dos videogames. Nunca vai deixar de ser bom.",
+      "data": "2024-02-15T14:50:00Z"
     },
     {
       "id": "a11",
-      "usuarioId": "u3",
-      "jogoId": "j4",
-      "nota": 4,
-      "comentario": "Decepcionante.",
-      "data": "2024-03-10T14:20:00Z"
+      "usuarioId": "u11",
+      "jogoId": "j7",
+      "nota": 10,
+      "comentario": "A dinâmica de trocar entre os três protagonistas durante a campanha é genial.",
+      "data": "2024-03-01T16:30:00Z"
     },
     {
       "id": "a12",
-      "usuarioId": "u3",
-      "jogoId": "j6",
-      "nota": 9,
-      "comentario": "Um dos melhores jogos que já joguei nos últimos anos. A construção de mundo é fenomenal, o design de som te imerge completamente na atmosfera, e o loop de gameplay é extremamente viciante. Passei mais de 100 horas apenas explorando o mapa e fazendo missões secundárias sem nem tocar na campanha principal por um bom tempo. O único ponto negativo é que o inventário pode ficar um pouco confuso de gerenciar no late game, mas nada que estrague a experiência. Recomendo de olhos fechados para qualquer fã do gênero RPG de ação.",
-      "data": "2024-04-05T21:00:00Z"
+      "usuarioId": "u12",
+      "jogoId": "j7",
+      "nota": 8,
+      "comentario": "O mundo é incrível e cheio de detalhes, mas o GTA Online hoje em dia está um caos.",
+      "data": "2024-03-03T11:15:00Z"
     },
     {
       "id": "a13",
-      "usuarioId": "u3",
-      "jogoId": "j3",
-      "nota": 7,
-      "comentario": "Bom para passar o tempo, mas não é inesquecível.",
-      "data": "2024-04-20T11:45:00Z"
+      "usuarioId": "u13",
+      "jogoId": "j7",
+      "nota": 10,
+      "comentario": "A sátira à sociedade e a recriação de Los Angeles são simplesmente obras-primas.",
+      "data": "2024-03-05T20:25:00Z"
     },
     {
       "id": "a14",
-      "usuarioId": "u3",
+      "usuarioId": "u14",
       "jogoId": "j7",
-      "nota": 2,
-      "comentario": "",
-      "data": "2024-05-12T09:30:00Z"
+      "nota": 9,
+      "comentario": "Envelheceu super bem. Dirigir pela cidade ouvindo as rádios é uma terapia.",
+      "data": "2024-03-08T09:40:00Z"
+    },
+    {
+      "id": "a15",
+      "usuarioId": "u1",
+      "jogoId": "j1",
+      "nota": 10,
+      "comentario": "Obra-prima, a história continua me emocionando como na primeira vez.",
+      "data": "2024-03-11T10:15:00Z"
+    },
+    {
+      "id": "a16",
+      "usuarioId": "u2",
+      "jogoId": "j1",
+      "nota": 9,
+      "comentario": "Gráficos incríveis, mas um pouco pesado no PC no lançamento.",
+      "data": "2024-03-12T16:30:00Z"
+    },
+    {
+      "id": "a17",
+      "usuarioId": "u3",
+      "jogoId": "j1",
+      "nota": 10,
+      "comentario": "Simplesmente perfeito, do começo ao fim. Imersão total.",
+      "data": "2024-03-14T20:45:00Z"
+    },
+    {
+      "id": "a18",
+      "usuarioId": "u4",
+      "jogoId": "j1",
+      "nota": 8,
+      "comentario": "Ótimo jogo, mas o preço está um pouco salgado para um remake.",
+      "data": "2024-03-15T09:10:00Z"
+    },
+    {
+      "id": "a19",
+      "usuarioId": "u5",
+      "jogoId": "j1",
+      "nota": 10,
+      "comentario": "A jogabilidade está bem mais fluida que a versão original.",
+      "data": "2024-03-16T11:20:00Z"
+    },
+    {
+      "id": "a20",
+      "usuarioId": "u6",
+      "jogoId": "j1",
+      "nota": 7,
+      "comentario": "Achei que teriam mais inovações nas mecânicas, mas continua bom.",
+      "data": "2024-03-17T14:05:00Z"
+    },
+    {
+      "id": "a21",
+      "usuarioId": "u7",
+      "jogoId": "j1",
+      "nota": 10,
+      "comentario": "Os detalhes dos cenários e as expressões faciais são absurdos.",
+      "data": "2024-03-18T18:50:00Z"
+    },
+    {
+      "id": "a22",
+      "usuarioId": "u8",
+      "jogoId": "j1",
+      "nota": 9,
+      "comentario": "Um dos melhores jogos já feitos. A tensão é constante.",
+      "data": "2024-03-19T21:15:00Z"
+    },
+    {
+      "id": "a23",
+      "usuarioId": "u9",
+      "jogoId": "j1",
+      "nota": 10,
+      "comentario": "Atuação impecável dos personagens. Trilha sonora inesquecível.",
+      "data": "2024-03-20T08:40:00Z"
+    },
+    {
+      "id": "a24",
+      "usuarioId": "u10",
+      "jogoId": "j1",
+      "nota": 6,
+      "comentario": "Tive problemas de travamento durante algumas cutscenes.",
+      "data": "2024-03-21T13:25:00Z"
+    },
+    {
+      "id": "a25",
+      "usuarioId": "u11",
+      "jogoId": "j104",
+      "nota": 10,
+      "comentario": "A espera valeu a pena! A movimentação da Hornet é incrível.",
+      "data": "2024-04-01T10:00:00Z"
+    },
+    {
+      "id": "a26",
+      "usuarioId": "u12",
+      "jogoId": "j104",
+      "nota": 10,
+      "comentario": "Trilha sonora impecável e chefes extremamente desafiadores.",
+      "data": "2024-04-02T15:30:00Z"
+    },
+    {
+      "id": "a27",
+      "usuarioId": "u13",
+      "jogoId": "j104",
+      "nota": 9,
+      "comentario": "Tão bom quanto o primeiro, um mapa gigante para explorar.",
+      "data": "2024-04-03T19:45:00Z"
+    },
+    {
+      "id": "a28",
+      "usuarioId": "u14",
+      "jogoId": "j104",
+      "nota": 10,
+      "comentario": "Design de níveis genial. Um verdadeiro mestre dos metroidvanias.",
+      "data": "2024-04-05T08:10:00Z"
+    },
+    {
+      "id": "a29",
+      "usuarioId": "u15",
+      "jogoId": "j104",
+      "nota": 8,
+      "comentario": "Alguns picos de dificuldade me frustraram um pouco, mas o jogo brilha.",
+      "data": "2024-04-06T14:20:00Z"
+    },
+    {
+      "id": "a30",
+      "usuarioId": "u1",
+      "jogoId": "j104",
+      "nota": 10,
+      "comentario": "Gráficos lindos, a direção de arte está de parabéns mais uma vez.",
+      "data": "2024-04-07T11:55:00Z"
+    },
+    {
+      "id": "a31",
+      "usuarioId": "u2",
+      "jogoId": "j104",
+      "nota": 10,
+      "comentario": "Simplesmente viciante. Não consigo parar de jogar.",
+      "data": "2024-04-08T22:30:00Z"
+    },
+    {
+      "id": "a32",
+      "usuarioId": "u3",
+      "jogoId": "j104",
+      "nota": 9,
+      "comentario": "Combate muito mais ágil e agressivo que o do cavaleiro original.",
+      "data": "2024-04-10T17:15:00Z"
+    },
+    {
+      "id": "a33",
+      "usuarioId": "u4",
+      "jogoId": "j104",
+      "nota": 10,
+      "comentario": "Obra-prima dos jogos indies. Cada área tem uma identidade forte.",
+      "data": "2024-04-11T09:40:00Z"
+    },
+    {
+      "id": "a34",
+      "usuarioId": "u5",
+      "jogoId": "j104",
+      "nota": 7,
+      "comentario": "Demorou tanto para sair que acabei criando expectativas altas demais.",
+      "data": "2024-04-12T13:10:00Z"
+    },
+    {
+      "id": "a35",
+      "usuarioId": "u6",
+      "jogoId": "j102",
+      "nota": 9,
+      "comentario": "O sistema de combate por turnos com ações em tempo real é muito inovador.",
+      "data": "2024-05-01T16:00:00Z"
+    },
+    {
+      "id": "a36",
+      "usuarioId": "u7",
+      "jogoId": "j102",
+      "nota": 10,
+      "comentario": "História sombria e intrigante em um mundo visualmente deslumbrante.",
+      "data": "2024-05-02T20:30:00Z"
+    },
+    {
+      "id": "a37",
+      "usuarioId": "u8",
+      "jogoId": "j102",
+      "nota": 8,
+      "comentario": "Gráficos excelentes, mas achei algumas batalhas comuns longas demais.",
+      "data": "2024-05-04T12:15:00Z"
+    },
+    {
+      "id": "a38",
+      "usuarioId": "u9",
+      "jogoId": "j102",
+      "nota": 10,
+      "comentario": "A premissa da Pintora é uma das histórias mais originais que já joguei.",
+      "data": "2024-05-05T09:50:00Z"
+    },
+    {
+      "id": "a39",
+      "usuarioId": "u10",
+      "jogoId": "j102",
+      "nota": 9,
+      "comentario": "RPG de altíssima qualidade com personagens incrivelmente cativantes.",
+      "data": "2024-05-06T18:40:00Z"
+    },
+    {
+      "id": "a40",
+      "usuarioId": "u11",
+      "jogoId": "j102",
+      "nota": 7,
+      "comentario": "A atmosfera é boa, mas o ritmo da campanha cai um pouco na metade.",
+      "data": "2024-05-08T14:25:00Z"
+    },
+    {
+      "id": "a41",
+      "usuarioId": "u12",
+      "jogoId": "j102",
+      "nota": 10,
+      "comentario": "Uma grande surpresa! A direção de arte ao estilo Belle Époque é linda.",
+      "data": "2024-05-09T21:10:00Z"
+    },
+    {
+      "id": "a42",
+      "usuarioId": "u13",
+      "jogoId": "j102",
+      "nota": 8,
+      "comentario": "Mecânicas interessantes que exigem muita atenção do jogador para bloquear.",
+      "data": "2024-05-11T11:05:00Z"
+    },
+    {
+      "id": "a43",
+      "usuarioId": "u14",
+      "jogoId": "j102",
+      "nota": 10,
+      "comentario": "Trilha sonora fantástica e lutas contra chefes simplesmente épicas.",
+      "data": "2024-05-12T15:50:00Z"
+    },
+    {
+      "id": "a44",
+      "usuarioId": "u15",
+      "jogoId": "j102",
+      "nota": 9,
+      "comentario": "Um RPG muito sólido que traz um frescor necessário para o gênero de turnos.",
+      "data": "2024-05-14T08:30:00Z"
+    },
+    {
+      "id": "a45",
+      "usuarioId": "u15",
+      "jogoId": "j7",
+      "nota": 9,
+      "comentario": "Algumas mecânicas estão datadas se comparadas ao RDR2, mas a diversão é garantida.",
+      "data": "2024-03-10T14:10:00Z"
+    },
+    {
+      "id": "a46",
+      "usuarioId": "u1",
+      "jogoId": "j5",
+      "nota": 10,
+      "comentario": "A arte é belíssima e o combate é super fluído. O melhor metroidvania moderno.",
+      "data": "2024-04-12T10:20:00Z"
+    },
+    {
+      "id": "a47",
+      "usuarioId": "u2",
+      "jogoId": "j5",
+      "nota": 9,
+      "comentario": "Dificuldade bem alta em alguns chefes, mas é muito recompensador vencer.",
+      "data": "2024-04-14T17:35:00Z"
+    },
+    {
+      "id": "a48",
+      "usuarioId": "u3",
+      "jogoId": "j5",
+      "nota": 10,
+      "comentario": "É impressionante o tamanho desse jogo e a quantidade de conteúdo pelo preço que cobram.",
+      "data": "2024-04-16T22:15:00Z"
+    },
+    {
+      "id": "a49",
+      "usuarioId": "u4",
+      "jogoId": "j5",
+      "nota": 9,
+      "comentario": "O DLC Godmaster e o Panteão me fizeram suar frio de frustração, muito bom!",
+      "data": "2024-04-18T13:45:00Z"
+    },
+    {
+      "id": "a50",
+      "usuarioId": "u5",
+      "jogoId": "j5",
+      "nota": 10,
+      "comentario": "Exploração fantástica, você realmente se sente perdido explorando as ruínas desse reino.",
+      "data": "2024-04-20T08:50:00Z"
+    },
+    {
+      "id": "a51",
+      "usuarioId": "u6",
+      "jogoId": "j2",
+      "nota": 10,
+      "comentario": "A história do Arthur Morgan mudou a minha vida. É puro cinema nos videogames.",
+      "data": "2024-05-01T14:30:00Z"
+    },
+    {
+      "id": "a52",
+      "usuarioId": "u7",
+      "jogoId": "j2",
+      "nota": 10,
+      "comentario": "Gráficos absurdos. Cavalgue pela floresta durante a neblina e você entenderá.",
+      "data": "2024-05-05T09:10:00Z"
+    },
+    {
+      "id": "a53",
+      "usuarioId": "u8",
+      "jogoId": "j2",
+      "nota": 9,
+      "comentario": "Atenção aos detalhes nunca antes vista, mas o ritmo de algumas animações é um pouco lento.",
+      "data": "2024-05-08T18:25:00Z"
+    },
+    {
+      "id": "a54",
+      "usuarioId": "u9",
+      "jogoId": "j2",
+      "nota": 10,
+      "comentario": "Final emocionante e devastador. A conexão que você cria com os personagens é surreal.",
+      "data": "2024-05-12T20:50:00Z"
+    },
+    {
+      "id": "a55",
+      "usuarioId": "u10",
+      "jogoId": "j2",
+      "nota": 10,
+      "comentario": "O realismo da física, da caça e da interação com cada NPC do mundo é inigualável.",
+      "data": "2024-05-15T11:40:00Z"
+    },
+    {
+      "id": "a56",
+      "usuarioId": "u11",
+      "jogoId": "j28",
+      "nota": 10,
+      "comentario": "Balançar de teia por Nova York nunca foi tão rápido e gostoso. As asas de teia são incríveis.",
+      "data": "2024-06-02T16:15:00Z"
+    },
+    {
+      "id": "a57",
+      "usuarioId": "u12",
+      "jogoId": "j28",
+      "nota": 9,
+      "comentario": "A transição entre jogar com o Peter e o Miles é instantânea e muito dinâmica.",
+      "data": "2024-06-05T10:05:00Z"
+    },
+    {
+      "id": "a58",
+      "usuarioId": "u13",
+      "jogoId": "j28",
+      "nota": 10,
+      "comentario": "O traje do simbionte e a representação do Venom ficaram brutais. Combate puramente épico.",
+      "data": "2024-06-08T19:30:00Z"
+    },
+    {
+      "id": "a59",
+      "usuarioId": "u14",
+      "jogoId": "j28",
+      "nota": 8,
+      "comentario": "A história principal é fantástica, mas achei algumas missões secundárias muito repetitivas.",
+      "data": "2024-06-11T13:45:00Z"
+    },
+    {
+      "id": "a60",
+      "usuarioId": "u15",
+      "jogoId": "j28",
+      "nota": 10,
+      "comentario": "A viagem rápida instantânea usando o SSD do PS5 parece bruxaria. Jogaço!",
+      "data": "2024-06-14T21:10:00Z"
     }
   ]
 }

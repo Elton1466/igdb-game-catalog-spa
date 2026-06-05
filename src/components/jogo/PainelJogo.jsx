@@ -16,9 +16,6 @@ import Plataformas from "../common/Plataformas";
 import db from "../../assets/data.json";
 import ModalAvaliacoes from "../listagem-jogos/ModalAvaliacoes";
 
-// 1. IMPORTANDO O NOVO COMPONENTE
-import AvaliacoesComunidade from "./AvaliacoesComunidade"; // Ajuste o caminho se necessário
-
 const { Title, Text } = Typography;
 const { useBreakpoint } = Grid;
 
@@ -153,7 +150,6 @@ export default function PainelJogo({ jogo, onAvaliacaoMudou }) {
           aspectRatio: isMobile ? "auto" : "21/9",
         }}
       >
-        {/* PARTE ESQUERDA: Carrossel */}
         <div
           style={{
             flex: isMobile ? "none" : "0 0 65%",
@@ -200,7 +196,6 @@ export default function PainelJogo({ jogo, onAvaliacaoMudou }) {
           )}
         </div>
 
-        {/* PARTE DIREITA: Infos */}
         <div
           style={{
             flex: isMobile ? "none" : "0 0 35%",
@@ -320,16 +315,7 @@ export default function PainelJogo({ jogo, onAvaliacaoMudou }) {
 
             <div>
               <p style={{ fontSize: "14px", color: "#8f98a0", margin: 0 }}>
-                Direção / Dev:{" "}
-                <Link
-                  to={`/jogos?ordem=nota&desenvolvedora=${desenvolvedoraEncontrada.id}`}
-                  aria-label={`Ver mais jogos da desenvolvedora ${desenvolvedoraEncontrada.nome}`}
-                  style={{ color: "#66c0f4", transition: "color 0.2s" }}
-                  onMouseOver={(e) => (e.currentTarget.style.color = "#008BE8")}
-                  onMouseOut={(e) => (e.currentTarget.style.color = "#66c0f4")}
-                >
-                  {desenvolvedoraEncontrada.nome}
-                </Link>
+                Direção / Dev:{" "} {desenvolvedoraEncontrada.nome}
               </p>
             </div>
 
@@ -357,7 +343,6 @@ export default function PainelJogo({ jogo, onAvaliacaoMudou }) {
         </div>
       </div>
 
-      {/* MODAL DE AVALIAÇÃO */}
       <ModalAvaliacoes
         jogo={jogo}
         visible={isModalAvaliacaoVisible}

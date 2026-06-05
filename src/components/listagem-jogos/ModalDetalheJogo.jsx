@@ -66,10 +66,10 @@ export default function ModalDetalheJogo({ jogo, visible, onClose }) {
           marginTop: "10px",
         }}
       >
-        <div style={{ 
-          display: "flex", 
+        <div style={{
+          display: "flex",
           flexDirection: isMobile ? "column" : "row",
-          gap: "24px", 
+          gap: "24px",
           alignItems: isMobile ? "center" : "flex-start",
           textAlign: isMobile ? "center" : "left"
         }}>
@@ -78,7 +78,7 @@ export default function ModalDetalheJogo({ jogo, visible, onClose }) {
             alt={`Capa do jogo ${jogo.titulo}`}
             style={{
               width: isMobile ? "100%" : "220px",
-              maxWidth: "350px", 
+              maxWidth: "350px",
               aspectRatio: "16/9",
               objectFit: "cover",
               borderRadius: "6px",
@@ -91,7 +91,7 @@ export default function ModalDetalheJogo({ jogo, visible, onClose }) {
               flex: 1,
               display: "flex",
               flexDirection: "column",
-              alignItems: isMobile ? "center" : "flex-start", 
+              alignItems: isMobile ? "center" : "flex-start",
               gap: "8px",
             }}
           >
@@ -110,7 +110,7 @@ export default function ModalDetalheJogo({ jogo, visible, onClose }) {
             >
               <Title
                 id="modal-titulo-detalhe"
-                level={2} 
+                level={2}
                 style={{
                   color: "inherit",
                   margin: 0,
@@ -172,7 +172,7 @@ export default function ModalDetalheJogo({ jogo, visible, onClose }) {
             fontSize: "15px",
             lineHeight: "1.6",
             margin: 0,
-            textAlign: isMobile ? "center" : "left", 
+            textAlign: isMobile ? "center" : "left",
           }}
         >
           {jogo.sinopse}
@@ -215,12 +215,12 @@ export default function ModalDetalheJogo({ jogo, visible, onClose }) {
             }}
           />
 
-          <div style={{ 
-            display: "flex", 
-            alignItems: "center", 
+          <div style={{
+            display: "flex",
+            alignItems: "center",
             justifyContent: isMobile ? "center" : "flex-start",
-            flexWrap: "wrap", 
-            gap: "16px" 
+            flexWrap: "wrap",
+            gap: "16px"
           }}>
             <Text style={{ color: "#fff", fontWeight: "700", fontSize: "15px" }}>
               Plataformas disponíveis:

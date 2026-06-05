@@ -3,13 +3,11 @@ import { LeftOutlined, RightOutlined, StarFilled } from "@ant-design/icons";
 import { Link } from "react-router-dom";
 import db from "../../assets/data.json";
 
-// 1. IMPORTAMOS OS COMPONENTES PADRONIZADOS
 import Generos from "../common/Generos";
 import Plataformas from "../common/Plataformas";
 
 const { Title, Text } = Typography;
 
-// Seta Esquerda Customizada
 const CustomLeftArrow = (props) => {
   const { className, style, onClick } = props;
   return (
@@ -36,7 +34,6 @@ const CustomLeftArrow = (props) => {
   );
 };
 
-// Seta Direita Customizada
 const CustomRightArrow = (props) => {
   const { className, style, onClick } = props;
   return (
@@ -65,10 +62,9 @@ const CustomRightArrow = (props) => {
   );
 };
 
-// A FUNÇÃO renderPlatformIcon FOI TOTALMENTE DELETADA DAQUI!
 
 export default function CarrosselDestaques() {
-  // Ordenar os jogos pela data de lançamento (mais recentes primeiro) e pegar os 5 primeiros
+
   const top5Games = [...db.jogos]
     .sort((a, b) => new Date(b.dataLancamento) - new Date(a.dataLancamento))
     .slice(0, 5);
@@ -111,7 +107,7 @@ export default function CarrosselDestaques() {
                 textDecoration: "none",
               }}
             >
-              {/* LADO ESQUERDO: Imagem do Jogo que funciona como Link para os detalhes */}
+
               <Link
                 to={`/jogo/${jogo.id}`}
                 style={{
@@ -121,7 +117,6 @@ export default function CarrosselDestaques() {
                 }}
               />
 
-              {/* LADO DIREITO: Painel de Informações com Gradiente */}
               <div
                 style={{
                   flex: "0 0 35%",
@@ -133,7 +128,7 @@ export default function CarrosselDestaques() {
                   justifyContent: "center",
                 }}
               >
-                {/* Título Clicável */}
+
                 <Link to={`/jogo/${jogo.id}`}>
                   <Title
                     level={2}
@@ -159,7 +154,7 @@ export default function CarrosselDestaques() {
                   size="large"
                   style={{ width: "100%" }}
                 >
-                  {/* Avaliação */}
+
                   <div
                     style={{
                       display: "flex",
@@ -179,12 +174,10 @@ export default function CarrosselDestaques() {
                     </Text>
                   </div>
 
-                  {/* 2. SUBSTITUÍMOS O MAP DE TAGS ANTIGO PELO NOSSO COMPONENTE */}
                   <div>
                     <Generos generos={jogo.generos} />
                   </div>
 
-                  {/* 3. SUBSTITUÍMOS OS ÍCONES MANUAIS PELO NOSSO COMPONENTE */}
                   <div style={{ marginTop: "24px" }}>
                     <Text
                       style={{
