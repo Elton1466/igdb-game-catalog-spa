@@ -1,5 +1,5 @@
 import { useParams } from "react-router-dom";
-import { useContext, useState, useEffect } from "react";
+import { useContext, useState } from "react";
 import { Grid, Typography } from "antd";
 import { AuthContext } from "../contexts/AuthContext";
 import db from "../assets/data.json";
@@ -19,26 +19,19 @@ export default function GamePage() {
   const isMobile = !screens.md;
 
   const jogoEncontrado = db.jogos.find((jogo) => jogo.id === id);
-
-  const [avaliacoesDoJogo, setAvaliacoesDoJogo] = useState([]);
+  const [, setRefreshTick] = useState(0);
 
   const carregarAvaliacoes = () => {
-    if (!jogoEncontrado) return;
-
-    const avaliacoesAtualizadas = db.avaliacoes
-      .filter((aval) => aval.jogoId === jogoEncontrado.id)
-      .sort((a, b) => new Date(b.data) - new Date(a.data));
-
-    setAvaliacoesDoJogo(avaliacoesAtualizadas);
+    setRefreshTick((tick) => tick + 1);
   };
-
-  useEffect(() => {
-    carregarAvaliacoes();
-  }, [id, jogoEncontrado]);
 
   if (!jogoEncontrado) {
     return <NotFoundPage />;
   }
+
+  const avaliacoesDoJogo = db.avaliacoes
+    .filter((aval) => aval.jogoId === jogoEncontrado.id)
+    .sort((a, b) => new Date(b.data) - new Date(a.data));
 
   const jogosRecomendados = db.jogos
     .filter(

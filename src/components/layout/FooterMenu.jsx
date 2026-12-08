@@ -3,6 +3,7 @@ import { Row, Col, Typography, Button, Grid } from "antd";
 import { GithubOutlined, LinkedinOutlined } from "@ant-design/icons";
 import { Link, useLocation } from "react-router-dom";
 import { AuthContext } from "../../contexts/AuthContext";
+import logoImg from "../../assets/images/logo.png";
 
 const { Text } = Typography;
 const { useBreakpoint } = Grid;
@@ -78,7 +79,7 @@ export default function FooterMenu() {
       <Row gutter={[40, 40]} justify="space-between">
         <Col xs={24} md={6} style={{ textAlign: isMobile ? "center" : "left" }}>
           <img
-            src="/src/assets/images/logo.png"
+            src={logoImg}
             alt="Logotipo do IGDb"
             style={{
               height: "70px",

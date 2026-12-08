@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Space, Button, message } from "antd";
 import { EditOutlined, DeleteOutlined } from "@ant-design/icons";
 import db from "../../assets/data.json";

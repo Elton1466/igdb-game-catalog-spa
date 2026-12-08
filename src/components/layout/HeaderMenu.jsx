@@ -1,4 +1,5 @@
 import { useState, useContext } from "react";
+import logoImg from "../../assets/images/logo.png";
 import {
   Layout,
   Drawer,
@@ -140,7 +141,7 @@ export default function HeaderMenu() {
               style={{ display: "flex", alignItems: "center" }}
             >
               <img
-                src="/src/assets/images/logo.png"
+                src={logoImg}
                 alt="IGDb Logo"
                 style={{
                   height: isSmallMobile ? "35px" : "45px",
@@ -300,7 +301,7 @@ export default function HeaderMenu() {
               style={{ display: "flex", alignItems: "center" }}
             >
               <img
-                src="/src/assets/images/logo.png"
+                src={logoImg}
                 alt="IGDb Logo"
                 style={{
                   height: isMobile ? "40px" : "60px",

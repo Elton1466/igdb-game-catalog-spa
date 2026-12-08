@@ -1,4 +1,4 @@
-import { useState, useContext, useEffect } from "react";
+import { useContext } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { Typography, Tabs, Grid } from "antd";
 import { AuthContext } from "../contexts/AuthContext";
@@ -15,21 +15,15 @@ export default function PerfilPage() {
   const { user, favoritos } = useContext(AuthContext);
   const location = useLocation();
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState("1");
+
+  const params = new URLSearchParams(location.search);
+  const tabParam = params.get("tab");
+  const activeTab = tabParam && ["1", "2", "3"].includes(tabParam) ? tabParam : "1";
 
   const screens = useBreakpoint();
   const isMobile = !screens.md;
 
-  useEffect(() => {
-    const params = new URLSearchParams(location.search);
-    const tab = params.get("tab");
-    if (tab && ["1", "2", "3"].includes(tab)) {
-      setActiveTab(tab);
-    }
-  }, [location]);
-
   const handleTabChange = (key) => {
-    setActiveTab(key);
     navigate(`/perfil?tab=${key}`, { replace: true });
   };
 

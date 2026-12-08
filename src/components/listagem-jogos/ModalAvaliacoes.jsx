@@ -1,4 +1,4 @@
-import React, { useState, useContext, useEffect } from "react";
+import React, { useState, useContext } from "react";
 import { Modal, Typography, Rate, Input, Button, message, Grid } from "antd";
 import { StarFilled } from "@ant-design/icons";
 import { useNavigate } from "react-router-dom";
@@ -15,29 +15,21 @@ export default function ModalAvaliacoes({ jogo, visible, onClose }) {
   const screens = useBreakpoint();
   const isMobile = !screens.sm;
 
-  const [nota, setNota] = useState(0);
-  const [comentario, setComentario] = useState("");
+  const avaliacaoAtual =
+    visible && jogo && user
+      ? db.avaliacoes.find((a) => a.usuarioId === user.id && a.jogoId === jogo.id)
+      : null;
 
-  useEffect(() => {
-    if (visible && jogo) {
-      if (user) {
-        const avaliacaoExistente = db.avaliacoes.find(
-          (a) => a.usuarioId === user.id && a.jogoId === jogo.id
-        );
+  const modalKey = `${visible ? "open" : "closed"}-${jogo?.id ?? "none"}-${user?.id ?? "anon"}`;
+  const [prevModalKey, setPrevModalKey] = useState(modalKey);
+  const [nota, setNota] = useState(() => avaliacaoAtual?.nota ?? 0);
+  const [comentario, setComentario] = useState(() => avaliacaoAtual?.comentario || "");
 
-        if (avaliacaoExistente) {
-          setNota(avaliacaoExistente.nota);
-          setComentario(avaliacaoExistente.comentario || "");
-        } else {
-          setNota(0);
-          setComentario("");
-        }
-      } else {
-        setNota(0);
-        setComentario("");
-      }
-    }
-  }, [visible, jogo, user]);
+  if (prevModalKey !== modalKey) {
+    setPrevModalKey(modalKey);
+    setNota(avaliacaoAtual?.nota ?? 0);
+    setComentario(avaliacaoAtual?.comentario || "");
+  }
 
   const handleAvaliar = () => {
     if (!user) {
@@ -75,7 +67,10 @@ export default function ModalAvaliacoes({ jogo, visible, onClose }) {
 
     const avaliacoesDoJogo = db.avaliacoes.filter((a) => a.jogoId === jogo.id);
     const soma = avaliacoesDoJogo.reduce((acc, curr) => acc + curr.nota, 0);
-    jogo.notaMedia = soma / avaliacoesDoJogo.length;
+    const jogoIndex = db.jogos.findIndex((j) => j.id === jogo.id);
+    if (jogoIndex !== -1 && avaliacoesDoJogo.length > 0) {
+      db.jogos[jogoIndex].notaMedia = soma / avaliacoesDoJogo.length;
+    }
 
     onClose();
   };

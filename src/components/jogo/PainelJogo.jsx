@@ -7,7 +7,7 @@ import {
   LeftOutlined,
   RightOutlined,
 } from "@ant-design/icons";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { useState, useContext } from "react";
 import { AuthContext } from "../../contexts/AuthContext";
 
@@ -111,10 +111,6 @@ export default function PainelJogo({ jogo, onAvaliacaoMudou }) {
     }
     setIsModalAvaliacaoVisible(true);
   };
-
-  const avaliacoesDoJogo = db.avaliacoes
-    .filter((aval) => aval.jogoId === jogo.id)
-    .sort((a, b) => new Date(b.data) - new Date(a.data));
 
   return (
     <section

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Table, Typography, Space, Button } from "antd";
 import { StarFilled, StarOutlined } from "@ant-design/icons";
 import { Link } from "react-router-dom";

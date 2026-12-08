@@ -2,16 +2,16 @@ import { Carousel } from "antd";
 import { LeftOutlined, RightOutlined } from "@ant-design/icons";
 import { Link } from "react-router-dom";
 
-import imgAcao from "../../assets/images/categorias/acao.png"
-import imgSobrevivencia from "../../assets/images/categorias/sobrevivencia.png"
-import imgMundoAberto from "../../assets/images/categorias/mundo_aberto.png"
-import imgAventura from "../../assets/images/categorias/aventura.png"
-import imgRPG from "../../assets/images/categorias/rpg.png"
-import imgHAS from "../../assets/images/categorias/hack_and_slash.png"
-import imgMetroidvania from "../../assets/images/categorias/metroidvania.png"
-import imgIndie from "../../assets/images/categorias/indie.png"
-import imgTerror from "../../assets/images/categorias/terror.png"
-import imgEstrategia from "../../assets/images/categorias/estrategia.png"
+import imgAcao from "../../assets/images/categorias/acao.webp"
+import imgSobrevivencia from "../../assets/images/categorias/sobrevivencia.webp"
+import imgMundoAberto from "../../assets/images/categorias/mundo_aberto.webp"
+import imgAventura from "../../assets/images/categorias/aventura.webp"
+import imgRPG from "../../assets/images/categorias/rpg.webp"
+import imgHAS from "../../assets/images/categorias/hack_and_slash.webp"
+import imgMetroidvania from "../../assets/images/categorias/metroidvania.webp"
+import imgIndie from "../../assets/images/categorias/indie.webp"
+import imgTerror from "../../assets/images/categorias/terror.webp"
+import imgEstrategia from "../../assets/images/categorias/estrategia.webp"
 
 
 const categorias = [
