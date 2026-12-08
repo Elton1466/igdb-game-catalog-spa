@@ -66,6 +66,9 @@ docker run --rm -p 8080:80 igdb-game-catalog-spa
 ```
 Open `http://localhost:8080`.
 
+#### Deploying to Vercel
+This repository includes a pre-configured [`vercel.json`](vercel.json) with Vite build settings, asset caching, and SPA history fallback rewrites. Import the repository directly into Vercel with the default root directory — no environment variables are required.
+
 ### Academic Context & Contributors
 
 Developed for **Web Development 2** (*Desenvolvimento Web 2*) in the B.Sc. in Information Systems program at **IFSP — Campus São Paulo**, in collaboration with:
